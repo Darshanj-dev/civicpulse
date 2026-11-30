@@ -1,41 +1,41 @@
-id,department,urgency
-M01,ELECTRICITY,CRITICAL
-M02,ELECTRICITY,CRITICAL
-M03,ELECTRICITY,CRITICAL
-M04,ELECTRICITY,CRITICAL
-M05,ELECTRICITY,CRITICAL
-M06,ELECTRICITY,HIGH
-M07,ROADS,HIGH
-M08,ROADS,MEDIUM
-M09,ROADS,HIGH
-M10,ROADS,HIGH
-M11,ROADS,LOW
-M12,WASTE,LOW
-M13,WASTE,MEDIUM
-M14,WASTE,LOW
-M15,WASTE,MEDIUM
-M16,WATER,HIGH
-M17,WATER,HIGH
-M18,WATER,HIGH
-M19,WATER,HIGH
-M20,DRAINAGE,MEDIUM
-M21,DRAINAGE,HIGH
-M22,DRAINAGE,MEDIUM
-M23,DRAINAGE,HIGH
-M24,STREETLIGHT,LOW
-M25,STREETLIGHT,MEDIUM
-M26,STREETLIGHT,LOW
-M27,ELECTRICITY,CRITICAL
-M28,PUBLIC_HEALTH,MEDIUM
-M29,PUBLIC_HEALTH,MEDIUM
-M30,PUBLIC_HEALTH,MEDIUM
-M31,OTHER_REVIEW,UNKNOWN
-M32,OTHER_REVIEW,LOW
-M33,ROADS,MEDIUM
-M34,ELECTRICITY,CRITICAL
-M35,ROADS,MEDIUM
-M36,WASTE,CRITICAL
-M37,WATER,HIGH
-M38,DRAINAGE,HIGH
-M39,ELECTRICITY,CRITICAL
-M40,STREETLIGHT,LOW
+id,department,urgency,entities,reply
+M01,ELECTRICITY,CRITICAL,"[{""type"": ""ISSUE"", ""text"": ""live wire"", ""start"": 0, ""end"": 9}, {""type"": ""HAZARD"", ""text"": ""live wire"", ""start"": 0, ""end"": 9}, {""type"": ""LOCATION"", ""text"": ""Majestic"", ""start"": 23, ""end"": 31}]","Thank you for reporting. Your complaint about an electrical problem near Majestic has been registered. It has been sent to the Electricity (BESCOM) team for review. Please stay away from the spot. If anyone is in danger, call 112 or BESCOM 1912."
+M02,ELECTRICITY,CRITICAL,"[{""type"": ""ISSUE"", ""text"": ""live wire"", ""start"": 0, ""end"": 9}, {""type"": ""HAZARD"", ""text"": ""live wire"", ""start"": 0, ""end"": 9}]","Thank you for reporting. Your complaint about an electrical problem has been registered. It has been sent to the Electricity (BESCOM) team for review. Please stay away from the spot. If anyone is in danger, call 112 or BESCOM 1912. Please share the exact location or a nearby landmark."
+M03,ELECTRICITY,CRITICAL,"[{""type"": ""ISSUE"", ""text"": ""transformer sparking"", ""start"": 0, ""end"": 20}, {""type"": ""HAZARD"", ""text"": ""sparking"", ""start"": 12, ""end"": 20}, {""type"": ""LOCATION"", ""text"": ""Koramangala"", ""start"": 26, ""end"": 37}]","Thank you for reporting. Your complaint about an electrical problem near Koramangala has been registered. It has been sent to the Electricity (BESCOM) team for review. Please stay away from the spot. If anyone is in danger, call 112 or BESCOM 1912."
+M04,ELECTRICITY,CRITICAL,"[{""type"": ""ISSUE"", ""text"": ""current wire"", ""start"": 0, ""end"": 12}, {""type"": ""HAZARD"", ""text"": ""current wire"", ""start"": 0, ""end"": 12}, {""type"": ""LOCATION"", ""text"": ""Hebbal"", ""start"": 33, ""end"": 39}]",Namaskara! Hebbal hatra current/wire problem bagge nimma complaint register aagide. Idanna Electricity (BESCOM) team ge review ge kalsideevi. Daya maadi aa jaagadinda dooravidi. Yaarigadru danger idre 112 or BESCOM 1912 ge call maadi.
+M05,ELECTRICITY,CRITICAL,"[{""type"": ""LOCATION"", ""text"": ""ಮೆಜೆಸ್ಟಿಕ್"", ""start"": 0, ""end"": 10}, {""type"": ""ISSUE"", ""text"": ""ಕರೆಂಟ್ ತಂತಿ"", ""start"": 16, ""end"": 27}, {""type"": ""HAZARD"", ""text"": ""ಕರೆಂಟ್ ತಂತಿ"", ""start"": 16, ""end"": 27}]",ನಮಸ್ಕಾರ! ಮೆಜೆಸ್ಟಿಕ್ ಹತ್ತಿರ ವಿದ್ಯುತ್ ಸಮಸ್ಯೆ ಬಗ್ಗೆ ನಿಮ್ಮ ದೂರು ದಾಖಲಾಗಿದೆ. ಇದನ್ನು ವಿದ್ಯುತ್ (ಬೆಸ್ಕಾಂ) ತಂಡದ ಪರಿಶೀಲನೆಗೆ ಕಳುಹಿಸಲಾಗಿದೆ. ದಯವಿಟ್ಟು ಆ ಸ್ಥಳದಿಂದ ದೂರವಿರಿ. ಯಾರಿಗಾದರೂ ಅಪಾಯವಿದ್ದರೆ 112 ಅಥವಾ ಬೆಸ್ಕಾಂ 1912 ಗೆ ಕರೆ ಮಾಡಿ.
+M06,ELECTRICITY,HIGH,"[{""type"": ""ISSUE"", ""text"": ""electric"", ""start"": 0, ""end"": 8}, {""type"": ""LOCATION"", ""text"": ""HSR Layout"", ""start"": 34, ""end"": 44}]",Thank you for reporting. Your complaint about an electrical problem near HSR Layout has been registered. It has been sent to the Electricity (BESCOM) team for review. It has been marked urgent.
+M07,ROADS,HIGH,"[{""type"": ""LOCATION"", ""text"": ""Silk Board"", ""start"": 0, ""end"": 10}, {""type"": ""ISSUE"", ""text"": ""gundi"", ""start"": 25, ""end"": 30}, {""type"": ""DURATION"", ""text"": ""3 dina"", ""start"": 32, ""end"": 38}]",Namaskara! Silk Board hatra road gundi bagge nimma complaint register aagide. Idanna Roads team ge review ge kalsideevi. Idanna urgent anta mark maadideevi.
+M08,ROADS,MEDIUM,"[{""type"": ""ISSUE"", ""text"": ""pothole"", ""start"": 9, ""end"": 16}, {""type"": ""LOCATION"", ""text"": ""Silkboard"", ""start"": 21, ""end"": 30}]",Namaskara! Silk Board hatra road gundi bagge nimma complaint register aagide. Idanna Roads team ge review ge kalsideevi.
+M09,ROADS,HIGH,"[{""type"": ""ISSUE"", ""text"": ""gundi"", ""start"": 4, ""end"": 9}, {""type"": ""LOCATION"", ""text"": ""Banashankari"", ""start"": 15, ""end"": 27}]",Namaskara! Banashankari hatra road gundi bagge nimma complaint register aagide. Idanna Roads team ge review ge kalsideevi. Idanna urgent anta mark maadideevi.
+M10,ROADS,HIGH,"[{""type"": ""LOCATION"", ""text"": ""ಸಿಲ್ಕ್ ಬೋರ್ಡ್"", ""start"": 0, ""end"": 13}, {""type"": ""ISSUE"", ""text"": ""ಗುಂಡಿ"", ""start"": 25, ""end"": 30}, {""type"": ""DURATION"", ""text"": ""ಮೂರು ದಿನ"", ""start"": 35, ""end"": 43}]",ನಮಸ್ಕಾರ! ಸಿಲ್ಕ್ ಬೋರ್ಡ್ ಹತ್ತಿರ ರಸ್ತೆ ಗುಂಡಿ ಬಗ್ಗೆ ನಿಮ್ಮ ದೂರು ದಾಖಲಾಗಿದೆ. ಇದನ್ನು ರಸ್ತೆ ತಂಡದ ಪರಿಶೀಲನೆಗೆ ಕಳುಹಿಸಲಾಗಿದೆ. ಇದನ್ನು ತುರ್ತು ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ.
+M11,ROADS,LOW,"[{""type"": ""ISSUE"", ""text"": ""footpath broken"", ""start"": 0, ""end"": 15}, {""type"": ""LOCATION"", ""text"": ""Indiranagar"", ""start"": 21, ""end"": 32}]",Thank you for reporting. Your complaint about road damage near Indiranagar has been registered. It has been sent to the Roads team for review.
+M12,WASTE,LOW,"[{""type"": ""ISSUE"", ""text"": ""garbage"", ""start"": 0, ""end"": 7}, {""type"": ""LOCATION"", ""text"": ""BTM Layout"", ""start"": 25, ""end"": 35}, {""type"": ""DURATION"", ""text"": ""5 days"", ""start"": 40, ""end"": 46}]",Thank you for reporting. Your complaint about garbage near BTM Layout has been registered. It has been sent to the Solid Waste team for review.
+M13,WASTE,MEDIUM,"[{""type"": ""ISSUE"", ""text"": ""kasa"", ""start"": 0, ""end"": 4}, {""type"": ""LOCATION"", ""text"": ""Yeshwanthpur"", ""start"": 20, ""end"": 32}]",Namaskara! Yeshwanthpur hatra kasa bagge nimma complaint register aagide. Idanna Solid Waste team ge review ge kalsideevi.
+M14,WASTE,LOW,"[{""type"": ""ISSUE"", ""text"": ""ಕಸ ತೆಗೆದಿಲ್ಲ"", ""start"": 0, ""end"": 12}, {""type"": ""DURATION"", ""text"": ""ಒಂದು ವಾರ"", ""start"": 13, ""end"": 21}, {""type"": ""LOCATION"", ""text"": ""ಹೆಬ್ಬಾಳ"", ""start"": 28, ""end"": 35}]",ನಮಸ್ಕಾರ! ಹೆಬ್ಬಾಳ ಹತ್ತಿರ ಕಸ ಬಗ್ಗೆ ನಿಮ್ಮ ದೂರು ದಾಖಲಾಗಿದೆ. ಇದನ್ನು ಘನ ತ್ಯಾಜ್ಯ ತಂಡದ ಪರಿಶೀಲನೆಗೆ ಕಳುಹಿಸಲಾಗಿದೆ.
+M15,WASTE,MEDIUM,"[{""type"": ""ISSUE"", ""text"": ""dumping trash"", ""start"": 7, ""end"": 20}, {""type"": ""LOCATION"", ""text"": ""Malleshwaram"", ""start"": 26, ""end"": 38}]",Thank you for reporting. Your complaint about garbage near Malleshwaram has been registered. It has been sent to the Solid Waste team for review.
+M16,WATER,HIGH,"[{""type"": ""ISSUE"", ""text"": ""water supply"", ""start"": 0, ""end"": 12}, {""type"": ""LOCATION"", ""text"": ""Jayanagar"", ""start"": 18, ""end"": 27}, {""type"": ""DURATION"", ""text"": ""3 days"", ""start"": 28, ""end"": 34}]",Namaskara! Jayanagar hatra neeru supply bagge nimma complaint register aagide. Idanna Water Supply team ge review ge kalsideevi. Idanna urgent anta mark maadideevi.
+M17,WATER,HIGH,"[{""type"": ""ISSUE"", ""text"": ""neeru"", ""start"": 0, ""end"": 5}, {""type"": ""DURATION"", ""text"": ""2 dina"", ""start"": 26, ""end"": 32}]","Namaskara! neeru supply bagge nimma complaint register aagide. Idanna Water Supply team ge review ge kalsideevi. Idanna urgent anta mark maadideevi. Exact jaaga athva hatrada landmark heli, aaga bega sikkutte."
+M18,WATER,HIGH,"[{""type"": ""LOCATION"", ""text"": ""ಜಯನಗರ"", ""start"": 0, ""end"": 5}, {""type"": ""ISSUE"", ""text"": ""ನೀರು"", ""start"": 11, ""end"": 15}, {""type"": ""DURATION"", ""text"": ""೨ ದಿನ"", ""start"": 25, ""end"": 30}]",ನಮಸ್ಕಾರ! ಜಯನಗರ ಹತ್ತಿರ ನೀರು ಪೂರೈಕೆ ಬಗ್ಗೆ ನಿಮ್ಮ ದೂರು ದಾಖಲಾಗಿದೆ. ಇದನ್ನು ನೀರು ಸರಬರಾಜು ತಂಡದ ಪರಿಶೀಲನೆಗೆ ಕಳುಹಿಸಲಾಗಿದೆ. ಇದನ್ನು ತುರ್ತು ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ.
+M19,WATER,HIGH,"[{""type"": ""ISSUE"", ""text"": ""pipe burst"", ""start"": 0, ""end"": 10}, {""type"": ""LOCATION"", ""text"": ""Whitefield"", ""start"": 33, ""end"": 43}]",Thank you for reporting. Your complaint about water supply near Whitefield has been registered. It has been sent to the Water Supply team for review. It has been marked urgent.
+M20,DRAINAGE,MEDIUM,"[{""type"": ""ISSUE"", ""text"": ""drain"", ""start"": 0, ""end"": 5}, {""type"": ""LOCATION"", ""text"": ""Marathahalli"", ""start"": 19, ""end"": 31}]",Thank you for reporting. Your complaint about drainage near Marathahalli has been registered. It has been sent to the Storm-water Drains team for review.
+M21,DRAINAGE,HIGH,"[{""type"": ""ISSUE"", ""text"": ""flooding"", ""start"": 5, ""end"": 13}, {""type"": ""LOCATION"", ""text"": ""Hebbal"", ""start"": 17, ""end"": 23}]",Thank you for reporting. Your complaint about drainage near Hebbal has been registered. It has been sent to the Storm-water Drains team for review. It has been marked urgent.
+M22,DRAINAGE,MEDIUM,"[{""type"": ""LOCATION"", ""text"": ""ಇಂದಿರಾನಗರ"", ""start"": 0, ""end"": 9}, {""type"": ""ISSUE"", ""text"": ""ಚರಂಡಿ"", ""start"": 10, ""end"": 15}, {""type"": ""ISSUE"", ""text"": ""ನೀರು ನಿಂತಿದೆ"", ""start"": 33, ""end"": 45}]",ನಮಸ್ಕಾರ! ಇಂದಿರಾನಗರ ಹತ್ತಿರ ಚರಂಡಿ ಬಗ್ಗೆ ನಿಮ್ಮ ದೂರು ದಾಖಲಾಗಿದೆ. ಇದನ್ನು ಚರಂಡಿ ತಂಡದ ಪರಿಶೀಲನೆಗೆ ಕಳುಹಿಸಲಾಗಿದೆ.
+M23,DRAINAGE,HIGH,"[{""type"": ""ISSUE"", ""text"": ""manhole"", ""start"": 0, ""end"": 7}, {""type"": ""ISSUE"", ""text"": ""sewage"", ""start"": 17, ""end"": 23}, {""type"": ""LOCATION"", ""text"": ""KR Puram"", ""start"": 36, ""end"": 44}]",Thank you for reporting. Your complaint about drainage near KR Puram has been registered. It has been sent to the Storm-water Drains team for review. It has been marked urgent.
+M24,STREETLIGHT,LOW,"[{""type"": ""ISSUE"", ""text"": ""streetlight"", ""start"": 0, ""end"": 11}, {""type"": ""LOCATION"", ""text"": ""Malleshwaram"", ""start"": 24, ""end"": 36}, {""type"": ""DURATION"", ""text"": ""1 week"", ""start"": 37, ""end"": 43}]",Thank you for reporting. Your complaint about a streetlight near Malleshwaram has been registered. It has been sent to the Streetlights team for review.
+M25,STREETLIGHT,MEDIUM,"[{""type"": ""ISSUE"", ""text"": ""street lights"", ""start"": 0, ""end"": 13}, {""type"": ""LOCATION"", ""text"": ""Koramangala"", ""start"": 29, ""end"": 40}]",Thank you for reporting. Your complaint about a streetlight near Koramangala has been registered. It has been sent to the Streetlights team for review.
+M26,STREETLIGHT,LOW,"[{""type"": ""LOCATION"", ""text"": ""ಕೋರಮಂಗಲ"", ""start"": 0, ""end"": 7}, {""type"": ""ISSUE"", ""text"": ""ಬೀದಿ ದೀಪ"", ""start"": 13, ""end"": 21}]",ನಮಸ್ಕಾರ! ಕೋರಮಂಗಲ ಹತ್ತಿರ ಬೀದಿ ದೀಪ ಬಗ್ಗೆ ನಿಮ್ಮ ದೂರು ದಾಖಲಾಗಿದೆ. ಇದನ್ನು ಬೀದಿ ದೀಪ ತಂಡದ ಪರಿಶೀಲನೆಗೆ ಕಳುಹಿಸಲಾಗಿದೆ.
+M27,STREETLIGHT,LOW,"[{""type"": ""ISSUE"", ""text"": ""wire"", ""start"": 3, ""end"": 7}, {""type"": ""ISSUE"", ""text"": ""streetlight"", ""start"": 22, ""end"": 33}, {""type"": ""LOCATION"", ""text"": ""Jayanagar"", ""start"": 41, ""end"": 50}]",Thank you for reporting. Your complaint about a streetlight near Jayanagar has been registered. It has been sent to the Streetlights team for review.
+M28,PUBLIC_HEALTH,MEDIUM,"[{""type"": ""ISSUE"", ""text"": ""mosquitoes"", ""start"": 0, ""end"": 10}, {""type"": ""ISSUE"", ""text"": ""stagnant"", ""start"": 22, ""end"": 30}, {""type"": ""LOCATION"", ""text"": ""Whitefield"", ""start"": 37, ""end"": 47}]",Thank you for reporting. Your complaint about a public health problem near Whitefield has been registered. It has been sent to the Public Health team for review.
+M29,PUBLIC_HEALTH,MEDIUM,"[{""type"": ""ISSUE"", ""text"": ""dead dog"", ""start"": 0, ""end"": 8}, {""type"": ""LOCATION"", ""text"": ""Electronic City"", ""start"": 23, ""end"": 38}, {""type"": ""DURATION"", ""text"": ""2 days"", ""start"": 39, ""end"": 45}]",Thank you for reporting. Your complaint about a public health problem near Electronic City has been registered. It has been sent to the Public Health team for review.
+M30,PUBLIC_HEALTH,MEDIUM,"[{""type"": ""LOCATION"", ""text"": ""ವೈಟ್ಫೀಲ್ಡ್"", ""start"": 0, ""end"": 10}, {""type"": ""ISSUE"", ""text"": ""ಸೊಳ್ಳೆ"", ""start"": 11, ""end"": 17}, {""type"": ""ISSUE"", ""text"": ""ಕೆಟ್ಟ ವಾಸನೆ"", ""start"": 25, ""end"": 36}]",ನಮಸ್ಕಾರ! ವೈಟ್ಫೀಲ್ಡ್ ಹತ್ತಿರ ಆರೋಗ್ಯ/ನೈರ್ಮಲ್ಯ ಸಮಸ್ಯೆ ಬಗ್ಗೆ ನಿಮ್ಮ ದೂರು ದಾಖಲಾಗಿದೆ. ಇದನ್ನು ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ತಂಡದ ಪರಿಶೀಲನೆಗೆ ಕಳುಹಿಸಲಾಗಿದೆ.
+M31,OTHER_REVIEW,UNKNOWN,"[{""type"": ""LOCATION"", ""text"": ""BTM"", ""start"": 30, ""end"": 33}]",Thank you for reporting. Your complaint about your issue near BTM Layout has been registered. It has been sent to the review team for review.
+M32,OTHER_REVIEW,LOW,"[{""type"": ""LOCATION"", ""text"": ""HSR Layout"", ""start"": 33, ""end"": 43}]",Thank you for reporting. Your complaint about your issue near HSR Layout has been registered. It has been sent to the review team for review.
+M33,ROADS,MEDIUM,"[{""type"": ""ISSUE"", ""text"": ""pothole"", ""start"": 22, ""end"": 29}, {""type"": ""LOCATION"", ""text"": ""MG Road"", ""start"": 33, ""end"": 40}]",Thank you for reporting. Your complaint about road damage near MG Road has been registered. It has been sent to the Roads team for review.
+M34,ELECTRICITY,LOW,"[{""type"": ""ISSUE"", ""text"": ""wire"", ""start"": 0, ""end"": 4}, {""type"": ""LOCATION"", ""text"": ""Majestic"", ""start"": 29, ""end"": 37}]",Thank you for reporting. Your complaint about an electrical problem near Majestic has been registered. It has been sent to the Electricity (BESCOM) team for review.
+M35,ROADS,MEDIUM,"[{""type"": ""ISSUE"", ""text"": ""pothole"", ""start"": 0, ""end"": 7}]",Thank you for reporting. Your complaint about road damage has been registered. It has been sent to the Roads team for review. Please share the exact location or a nearby landmark.
+M36,WASTE,CRITICAL,"[{""type"": ""ISSUE"", ""text"": ""garbage"", ""start"": 0, ""end"": 7}, {""type"": ""HAZARD"", ""text"": ""smoke"", ""start"": 16, ""end"": 21}, {""type"": ""LOCATION"", ""text"": ""Hosur Road"", ""start"": 27, ""end"": 37}]","Thank you for reporting. Your complaint about garbage near Hosur Road has been registered. It has been sent to the Solid Waste team for review. Please stay away from the spot. If anyone is in danger, call 112 or BESCOM 1912."
+M37,WATER,HIGH,"[{""type"": ""ISSUE"", ""text"": ""no water"", ""start"": 0, ""end"": 8}, {""type"": ""LOCATION"", ""text"": ""Banashankari"", ""start"": 26, ""end"": 38}]",Thank you for reporting. Your complaint about water supply near Banashankari has been registered. It has been sent to the Water Supply team for review. It has been marked urgent.
+M38,DRAINAGE,HIGH,"[{""type"": ""ISSUE"", ""text"": ""sewage"", ""start"": 0, ""end"": 6}, {""type"": ""ISSUE"", ""text"": ""drain"", ""start"": 17, ""end"": 22}, {""type"": ""LOCATION"", ""text"": ""Jayanagar"", ""start"": 32, ""end"": 41}]",Thank you for reporting. Your complaint about drainage near Jayanagar has been registered. It has been sent to the Storm-water Drains team for review. It has been marked urgent.
+M39,ELECTRICITY,CRITICAL,"[{""type"": ""ISSUE"", ""text"": ""ಟ್ರಾನ್ಸ್ಫಾರ್ಮರ್"", ""start"": 0, ""end"": 15}, {""type"": ""HAZARD"", ""text"": ""ಬೆಂಕಿ"", ""start"": 21, ""end"": 26}, {""type"": ""LOCATION"", ""text"": ""ಹೆಬ್ಬಾಳ"", ""start"": 27, ""end"": 34}]",ನಮಸ್ಕಾರ! ಹೆಬ್ಬಾಳ ಹತ್ತಿರ ವಿದ್ಯುತ್ ಸಮಸ್ಯೆ ಬಗ್ಗೆ ನಿಮ್ಮ ದೂರು ದಾಖಲಾಗಿದೆ. ಇದನ್ನು ವಿದ್ಯುತ್ (ಬೆಸ್ಕಾಂ) ತಂಡದ ಪರಿಶೀಲನೆಗೆ ಕಳುಹಿಸಲಾಗಿದೆ. ದಯವಿಟ್ಟು ಆ ಸ್ಥಳದಿಂದ ದೂರವಿರಿ. ಯಾರಿಗಾದರೂ ಅಪಾಯವಿದ್ದರೆ 112 ಅಥವಾ ಬೆಸ್ಕಾಂ 1912 ಗೆ ಕರೆ ಮಾಡಿ.
+M40,STREETLIGHT,LOW,"[{""type"": ""ISSUE"", ""text"": ""streetlight"", ""start"": 0, ""end"": 11}, {""type"": ""LOCATION"", ""text"": ""Yeshwanthpur"", ""start"": 28, ""end"": 40}]",Thank you for reporting. Your complaint about a streetlight near Yeshwanthpur has been registered. It has been sent to the Streetlights team for review.

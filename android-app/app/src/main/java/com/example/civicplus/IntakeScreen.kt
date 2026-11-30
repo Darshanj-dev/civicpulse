@@ -110,6 +110,7 @@ fun IntakeScreen(vm: IntakeViewModel) {
             Text("Got a tracking code like CP-1A2B3C4D? Check its status in the Track tab.", fontSize = 11.sp, color = CP.Muted)
         }
         vm.savedRef?.let { ReferenceCard(it) }
+        vm.savedReply?.let { rp -> rp.text?.let { ReplyCard("Reply to send the citizen", it, rp.language) } }
         when (val s = vm.state) {
             IntakeState.Idle -> GlassCard {
                 Text("Start typing or tap a demo. Tags, details, route, urgency and location appear here live.", color = CP.Muted)
@@ -201,6 +202,7 @@ fun ResultView(r: AnalyzeResponse, note: String?) {
         Spacer(Modifier.height(16.dp))
         PredictionBlock("Urgency", r.urgency, if (r.urgency?.label == "CRITICAL") CP.Amber else CP.Bg1)
     }
+    r.reply?.let { rp -> rp.text?.let { ReplyCard("Draft reply to citizen", it, rp.language) } }
     GlassCard {
         SectionTitle("Location")
         Spacer(Modifier.height(10.dp))

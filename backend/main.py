@@ -13,6 +13,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 import classify
 import nlp
+import reply
 
 DB_PATH = Path(__file__).parent / "civicpulse.db"
 LOW_CONFIDENCE = 0.5
@@ -95,6 +96,7 @@ def build(text, conn):
     r["review_required"] = bool(reasons)
     r["review_reasons"] = reasons
     r["id"] = None
+    r["reply"] = reply.draft(r)
     return r
 
 
@@ -123,6 +125,7 @@ def create(body: ComplaintIn):
     with db() as conn:
         r = build(body.text, conn)
         r["id"] = "CP-" + uuid.uuid4().hex[:8].upper()
+        r["reply"] = reply.draft(r, ref=r["id"])
         loc = r["location"]
         conn.execute(
             "INSERT INTO complaints (id, redacted_text, normalized_text, issue, location, lat, lon,"

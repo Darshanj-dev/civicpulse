@@ -1,41 +1,41 @@
-id,text,department,urgency
-M01,live wire hanging near Majestic bus stand,ELECTRICITY,CRITICAL
-M02,"live wire hanging, still not fixed, kids nearby",ELECTRICITY,CRITICAL
-M03,transformer sparking near Koramangala,ELECTRICITY,CRITICAL
-M04,current wire road mele bidde ide Hebbal,ELECTRICITY,CRITICAL
-M05,ಮೆಜೆಸ್ಟಿಕ್ ಹತ್ರ ಕರೆಂಟ್ ತಂತಿ ಬಿದ್ದಿದೆ,ELECTRICITY,CRITICAL
-M06,electric pole leaning dangerously HSR Layout,ELECTRICITY,HIGH
-M07,"Silk Board hathraa dodda gundi, 3 dina aitu",ROADS,MEDIUM
-M08,roadalli pothole ide Silkboard,ROADS,MEDIUM
-M09,big gundi near Banashankari bike slip aaytu,ROADS,HIGH
-M10,ಸಿಲ್ಕ್ ಬೋರ್ಡ್ ಹತ್ರ ದೊಡ್ಡ ಗುಂಡಿ ಇದೆ ಮೂರು ದಿನ ಆಯ್ತು,ROADS,MEDIUM
-M11,footpath broken near Indiranagar metro,ROADS,MEDIUM
-M12,garbage not picked up in BTM Layout for 5 days,WASTE,LOW
-M13,kasa ella road mele Yeshwanthpur smell jaasti,WASTE,MEDIUM
-M14,ಕಸ ತೆಗೆದಿಲ್ಲ ಒಂದು ವಾರ ಆಯ್ತು ಹೆಬ್ಬಾಳ,WASTE,LOW
-M15,people dumping trash near Malleshwaram park,WASTE,LOW
-M16,water supply illa Jayanagar 3 days,WATER,HIGH
-M17,neeru barthilla nammanege 2 dina inda,WATER,HIGH
-M18,ಜಯನಗರದಲ್ಲಿ ನೀರು ಬರ್ತಿಲ್ಲ ೨ ದಿನದಿಂದ,WATER,HIGH
-M19,pipe burst water wasting on road Whitefield,WATER,HIGH
-M20,drain blocked near Marathahalli bridge,DRAINAGE,MEDIUM
-M21,road flooding at Hebbal after rain,DRAINAGE,HIGH
-M22,ಇಂದಿರಾನಗರ ಚರಂಡಿ ಬ್ಲಾಕ್ ಆಗಿದೆ ಮಳೆ ನೀರು ನಿಂತಿದೆ,DRAINAGE,MEDIUM
-M23,manhole open and sewage overflowing KR Puram,DRAINAGE,HIGH
-M24,streetlight not working Malleshwaram 1 week,STREETLIGHT,LOW
-M25,street lights off whole road Koramangala thumba dark,STREETLIGHT,MEDIUM
-M26,ಕೋರಮಂಗಲದಲ್ಲಿ ಬೀದಿ ದೀಪ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ,STREETLIGHT,LOW
-M27,"no wire exposed, just streetlight off in Jayanagar",STREETLIGHT,LOW
-M28,mosquitoes everywhere stagnant water Whitefield,PUBLIC_HEALTH,MEDIUM
-M29,dead dog lying on road Electronic City 2 days,PUBLIC_HEALTH,MEDIUM
-M30,ವೈಟ್ಫೀಲ್ಡ್ ಸೊಳ್ಳೆ ಜಾಸ್ತಿ ಕೆಟ್ಟ ವಾಸನೆ,PUBLIC_HEALTH,MEDIUM
-M31,tree branch hanging over road BTM,OTHER_REVIEW,UNKNOWN
-M32,noise from construction at night HSR Layout,OTHER_REVIEW,LOW
-M33,Call 9876543210 about pothole at MG Road,ROADS,MEDIUM
-M34,wire repaired yesterday near Majestic,ELECTRICITY,LOW
-M35,pothole near bus stand,ROADS,MEDIUM
-M36,garbage burning smoke near Hosur Road,WASTE,HIGH
-M37,no water since morning in Banashankari,WATER,MEDIUM
-M38,sewage smell and drain overflow Jayanagar,DRAINAGE,MEDIUM
-M39,ಟ್ರಾನ್ಸ್ಫಾರ್ಮರ್ ಹತ್ರ ಬೆಂಕಿ ಹೆಬ್ಬಾಳ,ELECTRICITY,CRITICAL
-M40,streetlight flickering near Yeshwanthpur station,STREETLIGHT,LOW
+id,text,department,urgency,entities
+M01,live wire hanging near Majestic bus stand,ELECTRICITY,CRITICAL,ISSUE:live wire|LOCATION:Majestic bus stand
+M02,"live wire hanging, still not fixed, kids nearby",ELECTRICITY,CRITICAL,ISSUE:live wire
+M03,transformer sparking near Koramangala,ELECTRICITY,CRITICAL,ISSUE:transformer sparking|LOCATION:Koramangala
+M04,current wire road mele bidde ide Hebbal,ELECTRICITY,CRITICAL,ISSUE:current wire|LOCATION:Hebbal
+M05,ಮೆಜೆಸ್ಟಿಕ್ ಹತ್ರ ಕರೆಂಟ್ ತಂತಿ ಬಿದ್ದಿದೆ,ELECTRICITY,CRITICAL,LOCATION:ಮೆಜೆಸ್ಟಿಕ್|ISSUE:ಕರೆಂಟ್ ತಂತಿ
+M06,electric pole leaning dangerously HSR Layout,ELECTRICITY,HIGH,ISSUE:electric pole|LOCATION:HSR Layout
+M07,"Silk Board hathraa dodda gundi, 3 dina aitu",ROADS,MEDIUM,LOCATION:Silk Board|ISSUE:gundi|DURATION:3 dina
+M08,roadalli pothole ide Silkboard,ROADS,MEDIUM,ISSUE:pothole|LOCATION:Silkboard
+M09,big gundi near Banashankari bike slip aaytu,ROADS,HIGH,ISSUE:gundi|LOCATION:Banashankari
+M10,ಸಿಲ್ಕ್ ಬೋರ್ಡ್ ಹತ್ರ ದೊಡ್ಡ ಗುಂಡಿ ಇದೆ ಮೂರು ದಿನ ಆಯ್ತು,ROADS,MEDIUM,LOCATION:ಸಿಲ್ಕ್ ಬೋರ್ಡ್|ISSUE:ಗುಂಡಿ|DURATION:ಮೂರು ದಿನ
+M11,footpath broken near Indiranagar metro,ROADS,MEDIUM,ISSUE:footpath broken|LOCATION:Indiranagar metro
+M12,garbage not picked up in BTM Layout for 5 days,WASTE,LOW,ISSUE:garbage|LOCATION:BTM Layout|DURATION:5 days
+M13,kasa ella road mele Yeshwanthpur smell jaasti,WASTE,MEDIUM,ISSUE:kasa|LOCATION:Yeshwanthpur
+M14,ಕಸ ತೆಗೆದಿಲ್ಲ ಒಂದು ವಾರ ಆಯ್ತು ಹೆಬ್ಬಾಳ,WASTE,LOW,ISSUE:ಕಸ|DURATION:ಒಂದು ವಾರ|LOCATION:ಹೆಬ್ಬಾಳ
+M15,people dumping trash near Malleshwaram park,WASTE,LOW,ISSUE:dumping trash|LOCATION:Malleshwaram park
+M16,water supply illa Jayanagar 3 days,WATER,HIGH,ISSUE:water supply|LOCATION:Jayanagar|DURATION:3 days
+M17,neeru barthilla nammanege 2 dina inda,WATER,HIGH,ISSUE:neeru|DURATION:2 dina
+M18,ಜಯನಗರದಲ್ಲಿ ನೀರು ಬರ್ತಿಲ್ಲ ೨ ದಿನದಿಂದ,WATER,HIGH,LOCATION:ಜಯನಗರ|ISSUE:ನೀರು|DURATION:೨ ದಿನ
+M19,pipe burst water wasting on road Whitefield,WATER,HIGH,ISSUE:pipe burst|LOCATION:Whitefield
+M20,drain blocked near Marathahalli bridge,DRAINAGE,MEDIUM,ISSUE:drain blocked|LOCATION:Marathahalli bridge
+M21,road flooding at Hebbal after rain,DRAINAGE,HIGH,ISSUE:flooding|LOCATION:Hebbal
+M22,ಇಂದಿರಾನಗರ ಚರಂಡಿ ಬ್ಲಾಕ್ ಆಗಿದೆ ಮಳೆ ನೀರು ನಿಂತಿದೆ,DRAINAGE,MEDIUM,LOCATION:ಇಂದಿರಾನಗರ|ISSUE:ಚರಂಡಿ ಬ್ಲಾಕ್
+M23,manhole open and sewage overflowing KR Puram,DRAINAGE,HIGH,ISSUE:manhole open|ISSUE:sewage|LOCATION:KR Puram
+M24,streetlight not working Malleshwaram 1 week,STREETLIGHT,LOW,ISSUE:streetlight|LOCATION:Malleshwaram|DURATION:1 week
+M25,street lights off whole road Koramangala thumba dark,STREETLIGHT,MEDIUM,ISSUE:street lights|LOCATION:Koramangala
+M26,ಕೋರಮಂಗಲದಲ್ಲಿ ಬೀದಿ ದೀಪ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ,STREETLIGHT,LOW,LOCATION:ಕೋರಮಂಗಲ|ISSUE:ಬೀದಿ ದೀಪ
+M27,"no wire exposed, just streetlight off in Jayanagar",STREETLIGHT,LOW,ISSUE:streetlight|LOCATION:Jayanagar
+M28,mosquitoes everywhere stagnant water Whitefield,PUBLIC_HEALTH,MEDIUM,ISSUE:mosquitoes|ISSUE:stagnant water|LOCATION:Whitefield
+M29,dead dog lying on road Electronic City 2 days,PUBLIC_HEALTH,MEDIUM,ISSUE:dead dog|LOCATION:Electronic City|DURATION:2 days
+M30,ವೈಟ್ಫೀಲ್ಡ್ ಸೊಳ್ಳೆ ಜಾಸ್ತಿ ಕೆಟ್ಟ ವಾಸನೆ,PUBLIC_HEALTH,MEDIUM,LOCATION:ವೈಟ್ಫೀಲ್ಡ್|ISSUE:ಸೊಳ್ಳೆ|ISSUE:ಕೆಟ್ಟ ವಾಸನೆ
+M31,tree branch hanging over road BTM,OTHER_REVIEW,UNKNOWN,ISSUE:tree branch|LOCATION:BTM
+M32,noise from construction at night HSR Layout,OTHER_REVIEW,LOW,ISSUE:noise from construction|LOCATION:HSR Layout
+M33,Call 9876543210 about pothole at MG Road,ROADS,MEDIUM,ISSUE:pothole|LOCATION:MG Road
+M34,wire repaired yesterday near Majestic,ELECTRICITY,LOW,ISSUE:wire|LOCATION:Majestic
+M35,pothole near bus stand,ROADS,MEDIUM,ISSUE:pothole|LOCATION:bus stand
+M36,garbage burning smoke near Hosur Road,WASTE,HIGH,ISSUE:garbage burning|LOCATION:Hosur Road
+M37,no water since morning in Banashankari,WATER,MEDIUM,ISSUE:no water|LOCATION:Banashankari
+M38,sewage smell and drain overflow Jayanagar,DRAINAGE,MEDIUM,ISSUE:sewage smell|ISSUE:drain overflow|LOCATION:Jayanagar
+M39,ಟ್ರಾನ್ಸ್ಫಾರ್ಮರ್ ಹತ್ರ ಬೆಂಕಿ ಹೆಬ್ಬಾಳ,ELECTRICITY,CRITICAL,ISSUE:ಟ್ರಾನ್ಸ್ಫಾರ್ಮರ್|ISSUE:ಬೆಂಕಿ|LOCATION:ಹೆಬ್ಬಾಳ
+M40,streetlight flickering near Yeshwanthpur station,STREETLIGHT,LOW,ISSUE:streetlight flickering|LOCATION:Yeshwanthpur station

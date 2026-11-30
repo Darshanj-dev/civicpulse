@@ -26,6 +26,7 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import retrofit2.HttpException
 
+// ---------------------------------------------------------------- app-wide navigation
 object Nav {
     var tab by mutableIntStateOf(1)
     var trackRef by mutableStateOf("")
@@ -35,6 +36,7 @@ object Nav {
     }
 }
 
+// ---------------------------------------------------------------- tracking codes saved on this phone
 object MyRefs {
     private const val KEY = "my_refs"
     private fun prefs(c: Context) = c.getSharedPreferences("civicpulse_refs", Context.MODE_PRIVATE)
@@ -72,6 +74,7 @@ fun shareText(c: Context, id: String) {
     c.startActivity(Intent.createChooser(send, "Share tracking code"))
 }
 
+// ---------------------------------------------------------------- shown after Submit
 @Composable
 fun ReferenceCard(id: String) {
     val context = LocalContext.current
@@ -84,8 +87,10 @@ fun ReferenceCard(id: String) {
         Spacer(Modifier.height(10.dp))
         Text("Your tracking code · ನಿಮ್ಮ ಟ್ರ್ಯಾಕಿಂಗ್ ಕೋಡ್", fontSize = 12.sp, color = CP.Bg1)
         SelectionContainer {
-            Text(id, fontSize = 30.sp, fontWeight = FontWeight.Bold, fontFamily = FontFamily.Monospace,
-                color = CP.Bg1, letterSpacing = 2.sp)
+            Text(
+                id, fontSize = 30.sp, fontWeight = FontWeight.Bold, fontFamily = FontFamily.Monospace,
+                color = CP.Bg1, letterSpacing = 2.sp
+            )
         }
         Spacer(Modifier.height(10.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -106,6 +111,7 @@ fun ReferenceCard(id: String) {
     }
 }
 
+// ---------------------------------------------------------------- Track tab
 private val STEPS = listOf(
     "new" to "Received · ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
     "assigned" to "Assigned · ನಿಯೋಜಿಸಲಾಗಿದೆ",
@@ -198,6 +204,7 @@ fun TrackScreen() {
                 }
             }
         }
+
         if (mine.isNotEmpty()) {
             GlassCard {
                 SectionTitle("My complaints on this phone · ನನ್ನ ದೂರುಗಳು")
@@ -209,7 +216,9 @@ fun TrackScreen() {
                 Pill("Clear list") { MyRefs.clear(context); mine = emptyList() }
             }
         }
+
         error?.let { AlertCard("Not found", listOf(it), solid = false) }
+
         row?.let { c ->
             if (c.hazard == 1 && c.status != "resolved") {
                 AlertCard("⚠ Marked as a possible hazard", listOf("Sent for urgent review. In immediate danger call 112 or 1912 (BESCOM)."), solid = true)
@@ -270,7 +279,10 @@ fun TrackScreen() {
 
 @Composable
 fun StatusSteps(status: String) {
-    val current = if (status == "reopened") 0 else STEPS.indexOfFirst { it.first == status }.coerceAtLeast(0)
+    val current = when (status) {
+        "reopened" -> 0
+        else -> STEPS.indexOfFirst { it.first == status }.coerceAtLeast(0)
+    }
     if (status == "reopened") {
         Text("Reopened · ಮತ್ತೆ ತೆರೆಯಲಾಗಿದೆ", fontWeight = FontWeight.Bold, color = CP.AmberText)
         Spacer(Modifier.height(8.dp))
@@ -285,9 +297,11 @@ fun StatusSteps(status: String) {
                 contentAlignment = Alignment.Center
             ) { if (done) Text("✓", fontSize = 12.sp, fontWeight = FontWeight.Bold, color = CP.Bg1) }
             Spacer(Modifier.width(10.dp))
-            Text(label, fontSize = 14.sp,
+            Text(
+                label, fontSize = 14.sp,
                 fontWeight = if (i == current) FontWeight.Bold else FontWeight.Normal,
-                color = if (done) CP.Text else CP.Muted)
+                color = if (done) CP.Text else CP.Muted
+            )
         }
         if (i < STEPS.lastIndex) {
             Box(Modifier.padding(start = 10.dp).width(2.dp).height(14.dp).background(if (i < current) CP.Bg1 else CP.GlassBorder))

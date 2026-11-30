@@ -20,6 +20,7 @@ data class AnalyzeResponse(
     val native_script: String?,
     val romanized_text: String? = null,
     val input_script: String? = null,
+    val reply: Reply? = null,
     val tokens: List<Token>?,
     val entities: List<Entity>?,
     val department: Prediction?,
@@ -79,3 +80,5 @@ data class EventRow(
 data class ReviewReq(val actor: String, val reason: String, val department: String? = null, val urgency: String? = null, val status: String? = null)
 data class MergeReq(val complaint_ids: List<String>, val actor: String, val reason: String)
 data class SplitReq(val complaint_id: String, val actor: String, val reason: String)
+
+data class Reply(val language: String?, val text: String?, val note: String?)

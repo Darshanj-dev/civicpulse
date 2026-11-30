@@ -1,8 +1,11 @@
 """Kannada script -> romanized Kannada, so script complaints use the same pipeline as Kanglish ones.
 
 The model and lexicons were built on romanized text ("Silk Board hatra gundi"). A complaint typed
-in Kannada script is converted word by word: phrases, then a civic word list, then the word with
-a case suffix removed (ಜಯನಗರದಲ್ಲಿ -> jayanagar alli), otherwise rule transliteration (ITRANS).
+in Kannada script ("ಸಿಲ್ಕ್ ಬೋರ್ಡ್ ಹತ್ರ ಗುಂಡಿ") is converted word by word:
+  1. multi-word phrases (ಬೀದಿ ದೀಪ -> street light, ಸರಿ ಮಾಡಿಲ್ಲ -> not repaired)
+  2. a civic word list (places, issues, hazard, negation, numbers)
+  3. the same word with a case suffix removed (ಜಯನಗರದಲ್ಲಿ -> jayanagar alli)
+  4. otherwise rule transliteration (ITRANS, simplified to everyday spelling)
 Latin text and digits are left unchanged, so mixed-script complaints work too.
 """
 import re
@@ -13,8 +16,8 @@ try:
 except ImportError:
     sanscript = None
 
-KN_CHARS = re.compile(r"[ಀ-೿]")
-KN_RUN = re.compile(r"[ಀ-೿]+")
+KN_CHARS = re.compile("[\u0c80-\u0cff]")
+KN_RUN = re.compile("[\u0c80-\u0cff\u200c\u200d]+")
 KN_DIGITS = str.maketrans("೦೧೨೩೪೫೬೭೮೯", "0123456789")
 
 PHRASES = {
@@ -35,6 +38,7 @@ PHRASES = {
 }
 
 WORDS = {
+    # places (gazetteer aliases)
     "ಮೆಜೆಸ್ಟಿಕ್": "majestic", "ಹೆಬ್ಬಾಳ": "hebbal", "ಹೆಬ್ಬಾಳ್": "hebbal", "ಜಯನಗರ": "jayanagar",
     "ಕೋರಮಂಗಲ": "koramangala", "ಕೋರಮಂಗಳ": "koramangala", "ಇಂದಿರಾನಗರ": "indiranagar",
     "ವೈಟ್ಫೀಲ್ಡ್": "whitefield", "ಮಲ್ಲೇಶ್ವರಂ": "malleshwaram",
@@ -44,6 +48,7 @@ WORDS = {
     "ಎಚ್ಎಸ್ಆರ್": "hsr", "ಸಿಲ್ಕ್ಬೋರ್ಡ್": "silkboard",
     "ಸಿಲ್ಕ್": "silk", "ಬೋರ್ಡ್": "board", "ಸಿಟಿ": "city", "ಲೇಔಟ್": "layout", "ಜಂಕ್ಷನ್": "junction",
     "ಬಸ್": "bus", "ಸ್ಟ್ಯಾಂಡ್": "stand", "ನಿಲ್ದಾಣ": "station", "ಶಾಲೆ": "school", "ಆಸ್ಪತ್ರೆ": "hospital",
+    # issues
     "ಗುಂಡಿ": "gundi", "ಗುಂಡಿಗಳು": "potholes", "ರಸ್ತೆ": "road", "ರೋಡ್": "road", "ಫುಟ್ಪಾತ್": "footpath",
     "ಕಸ": "kasa", "ಕಸದ": "garbage", "ತ್ಯಾಜ್ಯ": "waste", "ನೀರು": "neeru", "ನೀರಿನ": "water",
     "ಪೈಪ್": "pipe", "ಚರಂಡಿ": "drain", "ಒಳಚರಂಡಿ": "sewage", "ಮ್ಯಾನ್ಹೋಲ್": "manhole",
@@ -51,9 +56,11 @@ WORDS = {
     "ಕರೆಂಟ್": "current", "ವಿದ್ಯುತ್": "electricity", "ತಂತಿ": "wire", "ವೈರ್": "wire",
     "ಟ್ರಾನ್ಸ್ಫಾರ್ಮರ್": "transformer", "ಶಾಕ್": "shock",
     "ಸೊಳ್ಳೆ": "mosquito", "ಸೊಳ್ಳೆಗಳು": "mosquitoes", "ವಾಸನೆ": "smell", "ನಾಯಿ": "dog", "ಮರ": "tree",
+    # hazard / state
     "ಬೆಂಕಿ": "fire", "ಹೊಗೆ": "smoke", "ಕಿಡಿ": "sparking", "ಬಿದ್ದಿದೆ": "fallen",
     "ನೇತಾಡ್ತಿದೆ": "hanging", "ನೇತಾಡುತ್ತಿದೆ": "hanging", "ಅಪಾಯ": "danger", "ಅಪಾಯಕಾರಿ": "danger",
     "ತುಂಬಿ": "overflow", "ತುಂಬಿದೆ": "overflow", "ಬ್ಲಾಕ್": "blocked", "ಒಡೆದಿದೆ": "burst", "ಲೀಕ್": "leak",
+    # function words (same spellings as the training data)
     "ಹತ್ರ": "hatra", "ಹತ್ತಿರ": "hatra", "ಅಲ್ಲಿ": "alli", "ಇದೆ": "ide", "ಆಯ್ತು": "aaytu", "ಆಗಿದೆ": "aagide",
     "ಇಲ್ಲ": "illa", "ಬರ್ತಿಲ್ಲ": "barthilla", "ಆಗಿಲ್ಲ": "aagilla", "ಮಾಡಿಲ್ಲ": "maadilla", "ಇನ್ನೂ": "innu",
     "ಇನ್ನು": "innu", "ಸರಿ": "sari", "ತುಂಬಾ": "thumba", "ಜಾಸ್ತಿ": "jaasti", "ದೊಡ್ಡ": "big", "ಬೇಗ": "urgent",
@@ -64,10 +71,14 @@ WORDS = {
     "ಏಳು": "seven", "ಹತ್ತು": "ten",
 }
 
+# longest first; the stem must be in WORDS for the split to be used
 SUFFIXES = [("ದಲ್ಲಿ", "alli"), ("ನಲ್ಲಿ", "alli"), ("ಯಲ್ಲಿ", "alli"), ("ಲ್ಲಿ", "alli"), ("ದಿಂದ", "inda"),
             ("ನಿಂದ", "inda"), ("ಯಿಂದ", "inda"), ("ಕ್ಕೆ", "ge"), ("ಗೆ", "ge"), ("ದ", ""), ("ನ", "")]
 
-_PHRASE_RX = re.compile("|".join(re.escape(p) for p in sorted(PHRASES, key=len, reverse=True)))
+_PIECE_RX = re.compile(
+    "(" + "|".join(re.escape(p) for p in sorted(PHRASES, key=len, reverse=True)) + ")"
+    + "|([\u0c80-\u0cff\u200c\u200d]+)|(.)", re.S)
+PUNCT = set(",.!?;:")
 
 
 def has_kannada(text: str) -> bool:
@@ -85,6 +96,7 @@ def _rule(word: str) -> str:
 
 
 def _word(w: str) -> str:
+    w = w.replace("\u200c", "").replace("\u200d", "")
     if w in WORDS:
         return WORDS[w]
     for suf, roman in SUFFIXES:
@@ -93,12 +105,68 @@ def _word(w: str) -> str:
     return _rule(w)
 
 
+def romanize_map(text: str):
+    """Return (romanized text, omap). omap[i] = (start, end) in the ORIGINAL text for roman char i,
+    so an entity found in the romanized text can be shown in the citizen's own script."""
+    if not has_kannada(text):
+        return text, [(i, i + 1) for i in range(len(text))]
+    text = text.translate(KN_DIGITS)  # same length, so offsets stay valid
+    chars = []  # (char, o_start, o_end)
+
+    def put(s, o0, o1):
+        for ch in s:
+            if ch.isspace():
+                if not chars or chars[-1][0] == " ":
+                    continue
+                ch = " "
+            elif ch in PUNCT and chars and chars[-1][0] == " ":
+                chars.pop()
+            chars.append((ch, o0, o1))
+
+    for m in _PIECE_RX.finditer(text):
+        o0, o1 = m.span()
+        if m.group(3) is not None:
+            ch = m.group(3)
+            put(ch, o0, o1)
+            continue
+        roman = PHRASES[m.group(1)] if m.group(1) else _word(m.group(2))
+        put(" ", o0, o0)
+        words = m.group(0).split(" ")
+        if m.group(1) and len(words) == len(roman.split(" ")):
+            # phrase with one roman word per Kannada word: keep word-level offsets
+            cur = o0
+            for w, r in zip(words, roman.split(" ")):
+                put(r, cur, cur + len(w))
+                put(" ", cur + len(w), cur + len(w))
+                cur += len(w) + 1
+        else:
+            put(roman, o0, o1)
+        put(" ", o1, o1)
+    while chars and chars[-1][0] == " ":
+        chars.pop()
+    return "".join(c for c, _, _ in chars), [(a, b) for _, a, b in chars]
+
+
 def romanize(text: str) -> str:
     """Convert Kannada-script words to romanized Kannada; leave everything else untouched."""
-    if not has_kannada(text):
-        return text
-    text = text.replace("\u200c", "").replace("\u200d", "").translate(KN_DIGITS)
-    text = _PHRASE_RX.sub(lambda m: " " + PHRASES[m.group(0)] + " ", text)
-    text = KN_RUN.sub(lambda m: " " + _word(m.group(0)) + " ", text)
-    text = re.sub(r"\s+([,.!?;:])", r"\1", text)
-    return re.sub(r"\s{2,}", " ", text).strip()
+    return romanize_map(text)[0]
+
+
+def strip_suffix(word: str) -> str:
+    """ಜಯನಗರದಲ್ಲಿ -> ಜಯನಗರ, ದಿನದಿಂದ -> ದಿನ (only when the stem is a known word)."""
+    for suf, _ in SUFFIXES:
+        if word.endswith(suf) and word[: -len(suf)] in WORDS:
+            return word[: -len(suf)]
+    return word
+
+
+def original_span(text: str, omap, start: int, end: int) -> str:
+    """Text in the citizen's own script behind romanized characters [start, end), without case endings."""
+    if not omap or start >= end or end > len(omap):
+        return text[start:end]
+    span = text[min(a for a, _ in omap[start:end]): max(b for _, b in omap[start:end])]
+    if has_kannada(span):
+        parts = span.split(" ")
+        parts[-1] = strip_suffix(parts[-1])
+        span = " ".join(parts)
+    return span
