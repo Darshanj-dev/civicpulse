@@ -46,19 +46,19 @@
       "baseline": null,
       "transformer_name": "mBERT",
       "transformer": 0.2718,
-      "n": 36,
+      "n": 186,
       "note": "Same split and seed for both models."
     },
     {
       "task": "Urgency",
       "metric": "macro-F1, validation",
       "classical_name": "TF-IDF + LR",
-      "classical": 1.0,
+      "classical": 0.9965,
       "baseline_name": null,
       "baseline": null,
       "transformer_name": "mBERT",
       "transformer": 0.2556,
-      "n": 36,
+      "n": 186,
       "note": "Critical recall on stress set: 1.0."
     },
     {
@@ -87,38 +87,38 @@
     },
     {
       "threshold": 0.3,
-      "coverage": 0.9167,
+      "coverage": 1.0,
       "accuracy": 1.0
     },
     {
       "threshold": 0.4,
-      "coverage": 0.8611,
+      "coverage": 0.9946,
       "accuracy": 1.0
     },
     {
       "threshold": 0.5,
-      "coverage": 0.5833,
+      "coverage": 0.9731,
       "accuracy": 1.0
     },
     {
       "threshold": 0.6,
-      "coverage": 0.1667,
+      "coverage": 0.914,
       "accuracy": 1.0
     },
     {
       "threshold": 0.7,
-      "coverage": 0.0278,
+      "coverage": 0.6613,
       "accuracy": 1.0
     },
     {
       "threshold": 0.8,
-      "coverage": 0.0,
-      "accuracy": null
+      "coverage": 0.2688,
+      "accuracy": 1.0
     },
     {
       "threshold": 0.9,
-      "coverage": 0.0,
-      "accuracy": null
+      "coverage": 0.0269,
+      "accuracy": 1.0
     }
   ],
   "failures": [
@@ -128,24 +128,10 @@
       "expected": "False",
       "got": "True",
       "cause": "historical hazard"
-    },
-    {
-      "input": "Silk Board hathraa dodda gundi, 3 dina aitu",
-      "check": "department",
-      "expected": "ROADS",
-      "got": "WATER",
-      "cause": "unseen Kannada spelling"
-    },
-    {
-      "input": "my neighbour plays loud music at night",
-      "check": "department",
-      "expected": "OTHER_REVIEW",
-      "got": "STREETLIGHT",
-      "cause": "out of scope"
     }
   ],
   "stress_total": 45,
-  "stress_passed": 42,
+  "stress_passed": 44,
   "critical_recall": 1.0,
   "false_critical": 1,
   "duplicates": {

@@ -1,125 +1,125 @@
 {
   "rows": {
-    "train": 168,
-    "val": 36,
-    "test": 36
+    "train": 868,
+    "val": 186,
+    "test": 186
   },
   "seed": 42,
   "department_val": {
     "macro_f1": 1.0,
     "accuracy": 1.0,
-    "n": 36,
+    "n": 186,
     "report": {
       "DRAINAGE": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 5.0
+        "support": 23.0
       },
       "ELECTRICITY": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 5.0
+        "support": 23.0
       },
       "OTHER_REVIEW": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 4.0
+        "support": 23.0
       },
       "PUBLIC_HEALTH": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 4.0
+        "support": 24.0
       },
       "ROADS": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 4.0
+        "support": 23.0
       },
       "STREETLIGHT": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 5.0
+        "support": 23.0
       },
       "WASTE": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 4.0
+        "support": 24.0
       },
       "WATER": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 5.0
+        "support": 23.0
       },
       "accuracy": 1.0,
       "macro avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 36.0
+        "support": 186.0
       },
       "weighted avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 36.0
+        "support": 186.0
       }
     }
   },
   "urgency_val": {
-    "macro_f1": 1.0,
-    "accuracy": 1.0,
-    "n": 36,
+    "macro_f1": 0.9965,
+    "accuracy": 0.9946,
+    "n": 186,
     "report": {
       "CRITICAL": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 3.0
+        "support": 12.0
       },
       "HIGH": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 11.0
+        "support": 50.0
       },
       "LOW": {
         "precision": 1.0,
-        "recall": 1.0,
-        "f1-score": 1.0,
-        "support": 9.0
+        "recall": 0.9824561403508771,
+        "f1-score": 0.9911504424778761,
+        "support": 57.0
       },
       "MEDIUM": {
-        "precision": 1.0,
+        "precision": 0.9827586206896551,
         "recall": 1.0,
-        "f1-score": 1.0,
-        "support": 12.0
+        "f1-score": 0.991304347826087,
+        "support": 57.0
       },
       "UNKNOWN": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 1.0
+        "support": 10.0
       },
-      "accuracy": 1.0,
+      "accuracy": 0.9946236559139785,
       "macro avg": {
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1-score": 1.0,
-        "support": 36.0
+        "precision": 0.9965517241379309,
+        "recall": 0.9964912280701753,
+        "f1-score": 0.9964909580607927,
+        "support": 186.0
       },
       "weighted avg": {
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1-score": 1.0,
-        "support": 36.0
+        "precision": 0.9947163515016686,
+        "recall": 0.9946236559139785,
+        "f1-score": 0.9946232421899242,
+        "support": 186.0
       }
     }
   }
