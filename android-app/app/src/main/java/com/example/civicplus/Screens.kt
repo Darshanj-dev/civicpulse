@@ -181,52 +181,6 @@ fun ComplaintCard(c: ComplaintRow, open: Boolean, onToggle: () -> Unit, vm: Dash
 }
 
 // ---------------------------------------------------------------- Incident map
-@Composable
-fun MapScreen(vm: DashboardViewModel) {
-    LaunchedEffect(Unit) { vm.refresh() }
-    val located = vm.complaints.filter { it.lat != null && it.lon != null }
-    val unknown = vm.complaints.filter { it.lat == null }
-    val groups = located.groupBy { it.location ?: "?" }
-    ScreenColumn {
-        RefreshRow("Incident map", "${located.size} approximate pins · ${unknown.size} unknown location", vm)
-        StatusLine(vm)
-        GlassCard {
-            SectionTitle("Bengaluru · approximate landmark centres")
-            Spacer(Modifier.height(8.dp))
-            Canvas(Modifier.fillMaxWidth().height(320.dp).clip(RoundedCornerShape(12.dp)).background(CP.Soft)) {
-                val minLat = 12.82; val maxLat = 13.10; val minLon = 77.45; val maxLon = 77.80
-                for (i in 1..3) {
-                    val x = size.width * i / 4f
-                    val y = size.height * i / 4f
-                    drawLine(Color(0xFFE0E0E0), Offset(x, 0f), Offset(x, size.height))
-                    drawLine(Color(0xFFE0E0E0), Offset(0f, y), Offset(size.width, y))
-                }
-                groups.values.forEach { g ->
-                    val p = g.first()
-                    val x = ((p.lon!! - minLon) / (maxLon - minLon)).toFloat() * size.width
-                    val y = (1f - ((p.lat!! - minLat) / (maxLat - minLat)).toFloat()) * size.height
-                    val r = (12f + 6f * g.size).coerceAtMost(48f)
-                    val hz = g.any { it.hazard == 1 && it.status != "resolved" }
-                    drawCircle(CP.Amber.copy(alpha = 0.35f), radius = r * 1.6f, center = Offset(x, y))
-                    drawCircle(if (hz) CP.Bg1 else CP.Amber, radius = r * 0.6f, center = Offset(x, y))
-                }
-            }
-            Spacer(Modifier.height(8.dp))
-            groups.forEach { (name, g) -> Text("📍 $name · ${g.size} report(s)", fontSize = 13.sp, color = CP.Text) }
-            Spacer(Modifier.height(4.dp))
-            Text("Black dot = active hazard. Bigger circle = more reports. Hotspots show reporting activity, not true prevalence.", fontSize = 12.sp, color = CP.Muted)
-        }
-        GlassCard {
-            SectionTitle("Unknown-location queue")
-            Spacer(Modifier.height(8.dp))
-            if (unknown.isEmpty()) Text("Empty", color = CP.Muted)
-            unknown.forEach { Text("${it.id}: ${it.redacted_text}", fontSize = 13.sp, color = CP.Text, modifier = Modifier.padding(vertical = 3.dp)) }
-            Text("Never guessed onto the map. An officer must confirm the place.", fontSize = 12.sp, color = CP.Muted)
-        }
-        Spacer(Modifier.height(24.dp))
-    }
-}
-
 // ---------------------------------------------------------------- Incident fusion
 @Composable
 fun IncidentScreen(vm: DashboardViewModel) {

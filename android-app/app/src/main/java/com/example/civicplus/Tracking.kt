@@ -253,6 +253,7 @@ fun TrackScreen() {
                 Spacer(Modifier.height(6.dp))
                 Text("Phone numbers and emails were removed before saving.", fontSize = 11.sp, color = CP.Muted)
             }
+            TrackLocationCard(c)
             GlassCard {
                 SectionTitle("History")
                 Spacer(Modifier.height(10.dp))
