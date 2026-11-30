@@ -1,0 +1,241 @@
+text,department,urgency,status,source_type
+road flooding silk board after rain yaaru nodtilla,DRAINAGE,HIGH,final,synthetic
+electric pole tilted our street pls check,ELECTRICITY,HIGH,final,synthetic
+streetlight not working malleshwaram 3 days innu sari maadilla,STREETLIGHT,LOW,final,synthetic
+no street lights Whitefield 1 week thumba problem aagide,STREETLIGHT,MEDIUM,final,synthetic
+streetlight not working Whitefield 4 dina inda sir pls help,STREETLIGHT,LOW,final,synthetic
+power cut near bus stand 2 days yaaru nodtilla,ELECTRICITY,MEDIUM,final,synthetic
+lamp post damaged Malleshwaram yaaru nodtilla,STREETLIGHT,LOW,final,synthetic
+"trash pile indiranagar near, dogs ella sir pls help",WASTE,MEDIUM,final,synthetic
+water leak Marathahalli opposite 4 dina inda plz fix,WATER,MEDIUM,final,synthetic
+small crack on road MG Road pls check,ROADS,LOW,final,synthetic
+"kasa ella road mele Yeshwanthpur, smell jaasti yaaru nodtilla",WASTE,MEDIUM,final,synthetic
+water logging MG Road near sir pls help,DRAINAGE,MEDIUM,final,synthetic
+"Whitefield near huge pothole, one month aaytu innu sari maadilla",ROADS,MEDIUM,final,synthetic
+"pipe burst opposite main road, water waste aagthide",WATER,HIGH,final,synthetic
+encroachment hathra Jayanagar plz fix,OTHER_REVIEW,LOW,final,synthetic
+dead dog on road whitefield today pls check,PUBLIC_HEALTH,MEDIUM,final,synthetic
+garbage vehicle barthilla Banashankari 10 days,WASTE,LOW,final,synthetic
+"street light off hathra Electronic City, thumba dark pls check",STREETLIGHT,MEDIUM,final,synthetic
+dirty water coming Yeshwanthpur plz fix,WATER,HIGH,final,synthetic
+live wire hanging near HSR Layout,ELECTRICITY,CRITICAL,final,synthetic
+tree branch near Malleshwaram,OTHER_REVIEW,UNKNOWN,final,synthetic
+live wire hanging behind indiranagar thumba problem aagide,ELECTRICITY,CRITICAL,final,synthetic
+no street lights KR Puram 4 dina inda sir pls help,STREETLIGHT,MEDIUM,final,synthetic
+dead dog on road Electronic City 3 days,PUBLIC_HEALTH,MEDIUM,final,synthetic
+tree branch near Hebbal innu sari maadilla,OTHER_REVIEW,UNKNOWN,final,synthetic
+dumping of waste behind KR Puram yaaru nodtilla,WASTE,MEDIUM,final,synthetic
+"big gundi on road hatra near bus stand, bike slip aaytu thumba problem aagide",ROADS,HIGH,final,synthetic
+garbage not collected Yeshwanthpur since yesterday sir pls help,WASTE,LOW,final,synthetic
+"exposed wires hatra Indiranagar, kids play there yaaru nodtilla",ELECTRICITY,CRITICAL,final,synthetic
+low water pressure Hebbal thumba problem aagide,WATER,LOW,final,synthetic
+"big gundi on road hatra near bus stand, bike slip aaytu thumba problem aagide",ROADS,HIGH,final,synthetic
+"kasa ella road mele malleshwaram, smell jaasti",WASTE,MEDIUM,final,synthetic
+encroachment hatra Yeshwanthpur plz fix,OTHER_REVIEW,LOW,final,synthetic
+neeru barthilla Marathahalli 10 days yaaru nodtilla,WATER,HIGH,final,synthetic
+footpath broken near Hebbal thumba problem aagide,ROADS,LOW,final,synthetic
+no street lights Marathahalli 10 days yaaru nodtilla,STREETLIGHT,MEDIUM,final,synthetic
+water supply illa Whitefield 4 dina inda innu sari maadilla,WATER,HIGH,final,synthetic
+"big gundi on road alli banashankari, bike slip aaytu pls check",ROADS,HIGH,final,synthetic
+"mosquitoes everywhere KR Puram, stagnant water yaaru nodtilla",PUBLIC_HEALTH,MEDIUM,final,synthetic
+"trash pile Indiranagar near, dogs ella plz fix",WASTE,MEDIUM,final,synthetic
+neeru barthilla Whitefield 1 week thumba problem aagide,WATER,HIGH,final,synthetic
+current wire road mele bidde ide BTM Layout pls check,ELECTRICITY,CRITICAL,final,synthetic
+lamp post damaged Banashankari pls check,STREETLIGHT,LOW,final,synthetic
+low water pressure Koramangala sir pls help,WATER,LOW,final,synthetic
+lamp post damaged Electronic City,STREETLIGHT,LOW,final,synthetic
+low water pressure kr puram pls check,WATER,LOW,final,synthetic
+footpath broken opposite Marathahalli,ROADS,LOW,final,synthetic
+drain blocked near bus stand opposite thumba problem aagide,DRAINAGE,MEDIUM,final,synthetic
+"trash pile koramangala near, dogs ella",WASTE,MEDIUM,final,synthetic
+sewage overflow yeshwanthpur since yesterday plz fix,DRAINAGE,HIGH,final,synthetic
+encroachment near near bus stand plz fix,OTHER_REVIEW,LOW,final,synthetic
+tree branch hatra marathahalli thumba problem aagide,OTHER_REVIEW,UNKNOWN,final,synthetic
+"stagnant water BTM Layout 3 days, dengue fear",PUBLIC_HEALTH,HIGH,final,synthetic
+noise from construction Hebbal pls check,OTHER_REVIEW,LOW,final,synthetic
+"roadalli pothole ide koramangala, 4 dina inda sir pls help",ROADS,MEDIUM,final,synthetic
+"stagnant water Malleshwaram one month, dengue fear pls check",PUBLIC_HEALTH,HIGH,final,synthetic
+"street light off hathra marathahalli, thumba dark yaaru nodtilla",STREETLIGHT,MEDIUM,final,synthetic
+neeru barthilla banashankari 10 days sir pls help,WATER,HIGH,final,synthetic
+"roadalli pothole ide koramangala, 4 dina inda plz fix",ROADS,MEDIUM,final,synthetic
+"roadalli pothole ide Hebbal, one month pls check",ROADS,MEDIUM,final,synthetic
+noise from construction Yeshwanthpur plz fix,OTHER_REVIEW,LOW,final,synthetic
+tree branch near jayanagar thumba problem aagide,OTHER_REVIEW,UNKNOWN,final,synthetic
+drain blocked Whitefield alli thumba problem aagide,DRAINAGE,MEDIUM,final,synthetic
+drain blocked jayanagar hatra,DRAINAGE,MEDIUM,final,synthetic
+dumping of waste hathra kr puram plz fix,WASTE,MEDIUM,final,synthetic
+"mosquitoes everywhere Yeshwanthpur, stagnant water",PUBLIC_HEALTH,MEDIUM,final,synthetic
+streetlight not working our street 3 days plz fix,STREETLIGHT,LOW,final,synthetic
+stray cattle Hebbal yaaru nodtilla,OTHER_REVIEW,LOW,final,synthetic
+"roadalli pothole ide our street, 2 days",ROADS,MEDIUM,final,synthetic
+"bad smell jayanagar opposite, health problem plz fix",PUBLIC_HEALTH,MEDIUM,final,synthetic
+no street lights main road 10 days yaaru nodtilla,STREETLIGHT,MEDIUM,final,synthetic
+"pipe burst opposite our street, water waste aagthide thumba problem aagide",WATER,HIGH,final,synthetic
+electric pole tilted our street sir pls help,ELECTRICITY,HIGH,final,synthetic
+manhole open hatra Whitefield pls check,DRAINAGE,HIGH,final,synthetic
+drain blocked Marathahalli opposite,DRAINAGE,MEDIUM,final,synthetic
+no street lights Electronic City since yesterday plz fix,STREETLIGHT,MEDIUM,final,synthetic
+streetlight not working Hebbal one month yaaru nodtilla,STREETLIGHT,LOW,final,synthetic
+garbage not collected MG Road 1 week thumba problem aagide,WASTE,LOW,final,synthetic
+"mosquitoes everywhere BTM Layout, stagnant water plz fix",PUBLIC_HEALTH,MEDIUM,final,synthetic
+"bad smell hsr layout alli, health problem pls check",PUBLIC_HEALTH,MEDIUM,final,synthetic
+"big gundi on road hathra Electronic City, bike slip aaytu sir pls help",ROADS,HIGH,final,synthetic
+transformer sparking Electronic City hathra pls check,ELECTRICITY,CRITICAL,final,synthetic
+"road damage main road hatra, accident aagbahudu plz fix",ROADS,HIGH,final,synthetic
+dead dog on road Hebbal 4 dina inda yaaru nodtilla,PUBLIC_HEALTH,MEDIUM,final,synthetic
+transformer sparking Jayanagar hatra sir pls help,ELECTRICITY,CRITICAL,final,synthetic
+water supply illa Koramangala 1 week innu sari maadilla,WATER,HIGH,final,synthetic
+sewage overflow Jayanagar since yesterday,DRAINAGE,HIGH,final,synthetic
+lamp post damaged Malleshwaram yaaru nodtilla,STREETLIGHT,LOW,final,synthetic
+"trash pile Koramangala behind, dogs ella pls check",WASTE,MEDIUM,final,synthetic
+"bad smell Majestic near, health problem yaaru nodtilla",PUBLIC_HEALTH,MEDIUM,final,synthetic
+"bad smell Marathahalli opposite, health problem",PUBLIC_HEALTH,MEDIUM,final,synthetic
+garbage vehicle barthilla mg road today sir pls help,WASTE,LOW,final,synthetic
+power cut Majestic since yesterday pls check,ELECTRICITY,MEDIUM,final,synthetic
+stray cattle Majestic yaaru nodtilla,OTHER_REVIEW,LOW,final,synthetic
+"road damage Marathahalli hathra, accident aagbahudu yaaru nodtilla",ROADS,HIGH,final,synthetic
+lamp post damaged near bus stand yaaru nodtilla,STREETLIGHT,LOW,final,synthetic
+live wire hanging opposite Majestic thumba problem aagide,ELECTRICITY,CRITICAL,final,synthetic
+power cut Indiranagar 4 dina inda pls check,ELECTRICITY,MEDIUM,final,synthetic
+manhole open hathra KR Puram plz fix,DRAINAGE,HIGH,final,synthetic
+current wire road mele bidde ide KR Puram,ELECTRICITY,CRITICAL,final,synthetic
+streetlight not working Electronic City 1 week,STREETLIGHT,LOW,final,synthetic
+"Whitefield opposite huge pothole, 3 days aaytu",ROADS,MEDIUM,final,synthetic
+"bad smell BTM Layout alli, health problem sir pls help",PUBLIC_HEALTH,MEDIUM,final,synthetic
+road flooding majestic after rain sir pls help,DRAINAGE,HIGH,final,synthetic
+dumping of waste near KR Puram pls check,WASTE,MEDIUM,final,synthetic
+tree branch hatra silk board pls check,OTHER_REVIEW,UNKNOWN,final,synthetic
+garbage vehicle barthilla hsr layout 10 days sir pls help,WASTE,LOW,final,synthetic
+"bad smell Indiranagar alli, health problem pls check",PUBLIC_HEALTH,MEDIUM,final,synthetic
+"stagnant water Jayanagar 3 days, dengue fear innu sari maadilla",PUBLIC_HEALTH,HIGH,final,synthetic
+"street light off hatra yeshwanthpur, thumba dark plz fix",STREETLIGHT,MEDIUM,final,synthetic
+power cut Electronic City 1 week,ELECTRICITY,MEDIUM,final,synthetic
+electric pole tilted Banashankari pls check,ELECTRICITY,HIGH,final,synthetic
+"pipe burst behind kr puram, water waste aagthide thumba problem aagide",WATER,HIGH,final,synthetic
+"stagnant water Hebbal 3 days, dengue fear sir pls help",PUBLIC_HEALTH,HIGH,final,synthetic
+noise from construction HSR Layout yaaru nodtilla,OTHER_REVIEW,LOW,final,synthetic
+"mosquitoes everywhere Hebbal, stagnant water",PUBLIC_HEALTH,MEDIUM,final,synthetic
+"mosquitoes everywhere kr puram, stagnant water thumba problem aagide",PUBLIC_HEALTH,MEDIUM,final,synthetic
+water leak Hebbal alli 3 days thumba problem aagide,WATER,MEDIUM,final,synthetic
+"pipe burst opposite Jayanagar, water waste aagthide pls check",WATER,HIGH,final,synthetic
+water supply illa our street today innu sari maadilla,WATER,HIGH,final,synthetic
+"street light off opposite malleshwaram, thumba dark",STREETLIGHT,MEDIUM,final,synthetic
+garbage vehicle barthilla Marathahalli 2 days innu sari maadilla,WASTE,LOW,final,synthetic
+road flooding main road after rain plz fix,DRAINAGE,HIGH,final,synthetic
+no street lights indiranagar 1 week sir pls help,STREETLIGHT,MEDIUM,final,synthetic
+streetlight not working BTM Layout 10 days innu sari maadilla,STREETLIGHT,LOW,final,synthetic
+water logging hebbal near thumba problem aagide,DRAINAGE,MEDIUM,final,synthetic
+encroachment behind majestic innu sari maadilla,OTHER_REVIEW,LOW,final,synthetic
+"Jayanagar hatra huge pothole, since yesterday aaytu thumba problem aagide",ROADS,MEDIUM,final,synthetic
+small crack on road Marathahalli yaaru nodtilla,ROADS,LOW,final,synthetic
+encroachment alli Marathahalli pls check,OTHER_REVIEW,LOW,final,synthetic
+dumping of waste behind jayanagar plz fix,WASTE,MEDIUM,final,synthetic
+electric pole tilted Koramangala yaaru nodtilla,ELECTRICITY,HIGH,final,synthetic
+dirty water coming kr puram sir pls help,WATER,HIGH,final,synthetic
+dirty water coming Malleshwaram plz fix,WATER,HIGH,final,synthetic
+"kasa ella road mele Silk Board, smell jaasti plz fix",WASTE,MEDIUM,final,synthetic
+sewage overflow electronic city 4 dina inda plz fix,DRAINAGE,HIGH,final,synthetic
+"kasa ella road mele silk board, smell jaasti sir pls help",WASTE,MEDIUM,final,synthetic
+garbage not collected HSR Layout 3 days innu sari maadilla,WASTE,LOW,final,synthetic
+encroachment hatra Indiranagar pls check,OTHER_REVIEW,LOW,final,synthetic
+drain blocked Whitefield hatra,DRAINAGE,MEDIUM,final,synthetic
+low water pressure Silk Board thumba problem aagide,WATER,LOW,final,synthetic
+dead dog on road MG Road since yesterday yaaru nodtilla,PUBLIC_HEALTH,MEDIUM,final,synthetic
+current wire road mele bidde ide silk board yaaru nodtilla,ELECTRICITY,CRITICAL,final,synthetic
+neeru barthilla near bus stand 4 dina inda pls check,WATER,HIGH,final,synthetic
+dumping of waste opposite Yeshwanthpur plz fix,WASTE,MEDIUM,final,synthetic
+lamp post damaged hebbal innu sari maadilla,STREETLIGHT,LOW,final,synthetic
+dead dog on road KR Puram today plz fix,PUBLIC_HEALTH,MEDIUM,final,synthetic
+dirty water coming KR Puram sir pls help,WATER,HIGH,final,synthetic
+"kasa ella road mele Malleshwaram, smell jaasti innu sari maadilla",WASTE,MEDIUM,final,synthetic
+stray cattle BTM Layout pls check,OTHER_REVIEW,LOW,final,synthetic
+water leak our street near since yesterday yaaru nodtilla,WATER,MEDIUM,final,synthetic
+stray cattle Whitefield plz fix,OTHER_REVIEW,LOW,final,synthetic
+garbage not collected our street 1 week plz fix,WASTE,LOW,final,synthetic
+water leak Silk Board near 1 week pls check,WATER,MEDIUM,final,synthetic
+dirty water coming hebbal yaaru nodtilla,WATER,HIGH,final,synthetic
+transformer sparking Majestic hatra pls check,ELECTRICITY,CRITICAL,final,synthetic
+"kasa ella road mele Malleshwaram, smell jaasti pls check",WASTE,MEDIUM,final,synthetic
+garbage vehicle barthilla Whitefield 10 days pls check,WASTE,LOW,final,synthetic
+neeru barthilla Banashankari one month yaaru nodtilla,WATER,HIGH,final,synthetic
+noise from construction BTM Layout pls check,OTHER_REVIEW,LOW,final,synthetic
+current wire road mele bidde ide banashankari pls check,ELECTRICITY,CRITICAL,final,synthetic
+noise from construction Malleshwaram thumba problem aagide,OTHER_REVIEW,LOW,final,synthetic
+"road damage Marathahalli opposite, accident aagbahudu thumba problem aagide",ROADS,HIGH,final,synthetic
+current wire road mele bidde ide marathahalli,ELECTRICITY,CRITICAL,final,synthetic
+"road damage Hebbal behind, accident aagbahudu sir pls help",ROADS,HIGH,final,synthetic
+"Majestic behind huge pothole, 1 week aaytu sir pls help",ROADS,MEDIUM,final,synthetic
+"trash pile KR Puram alli, dogs ella",WASTE,MEDIUM,final,synthetic
+electric pole tilted KR Puram thumba problem aagide,ELECTRICITY,HIGH,final,synthetic
+road flooding near bus stand after rain pls check,DRAINAGE,HIGH,final,synthetic
+dead dog on road silk board 1 week yaaru nodtilla,PUBLIC_HEALTH,MEDIUM,final,synthetic
+"big gundi on road hathra BTM Layout, bike slip aaytu sir pls help",ROADS,HIGH,final,synthetic
+"roadalli pothole ide hsr layout, today sir pls help",ROADS,MEDIUM,final,synthetic
+"mosquitoes everywhere majestic, stagnant water yaaru nodtilla",PUBLIC_HEALTH,MEDIUM,final,synthetic
+"pipe burst hatra HSR Layout, water waste aagthide thumba problem aagide",WATER,HIGH,final,synthetic
+footpath broken opposite KR Puram pls check,ROADS,LOW,final,synthetic
+dumping of waste hatra majestic thumba problem aagide,WASTE,MEDIUM,final,synthetic
+live wire hanging near Jayanagar thumba problem aagide,ELECTRICITY,CRITICAL,final,synthetic
+"exposed wires alli Whitefield, kids play there thumba problem aagide",ELECTRICITY,CRITICAL,final,synthetic
+tree branch alli Indiranagar innu sari maadilla,OTHER_REVIEW,UNKNOWN,final,synthetic
+stray cattle Jayanagar thumba problem aagide,OTHER_REVIEW,LOW,final,synthetic
+lamp post damaged Indiranagar pls check,STREETLIGHT,LOW,final,synthetic
+"street light off opposite our street, thumba dark yaaru nodtilla",STREETLIGHT,MEDIUM,final,synthetic
+sewage overflow Marathahalli one month plz fix,DRAINAGE,HIGH,final,synthetic
+small crack on road Malleshwaram yaaru nodtilla,ROADS,LOW,final,synthetic
+sewage overflow Electronic City 4 dina inda sir pls help,DRAINAGE,HIGH,final,synthetic
+drain blocked silk board alli plz fix,DRAINAGE,MEDIUM,final,synthetic
+road flooding our street after rain,DRAINAGE,HIGH,final,synthetic
+garbage vehicle barthilla Indiranagar 1 week,WASTE,LOW,final,synthetic
+small crack on road Malleshwaram,ROADS,LOW,final,synthetic
+footpath broken behind malleshwaram sir pls help,ROADS,LOW,final,synthetic
+manhole open hathra Hebbal innu sari maadilla,DRAINAGE,HIGH,final,synthetic
+"street light off near Indiranagar, thumba dark yaaru nodtilla",STREETLIGHT,MEDIUM,final,synthetic
+"stagnant water near bus stand 10 days, dengue fear pls check",PUBLIC_HEALTH,HIGH,final,synthetic
+manhole open hathra Majestic plz fix,DRAINAGE,HIGH,final,synthetic
+"mosquitoes everywhere BTM Layout, stagnant water innu sari maadilla",PUBLIC_HEALTH,MEDIUM,final,synthetic
+"stagnant water majestic 10 days, dengue fear sir pls help",PUBLIC_HEALTH,HIGH,final,synthetic
+"bad smell Koramangala near, health problem yaaru nodtilla",PUBLIC_HEALTH,MEDIUM,final,synthetic
+water supply illa our street 10 days sir pls help,WATER,HIGH,final,synthetic
+water logging Hebbal hathra plz fix,DRAINAGE,MEDIUM,final,synthetic
+"street light off alli malleshwaram, thumba dark plz fix",STREETLIGHT,MEDIUM,final,synthetic
+transformer sparking Jayanagar opposite plz fix,ELECTRICITY,CRITICAL,final,synthetic
+"btm layout near huge pothole, one month aaytu plz fix",ROADS,MEDIUM,final,synthetic
+small crack on road Majestic,ROADS,LOW,final,synthetic
+garbage not collected Indiranagar today sir pls help,WASTE,LOW,final,synthetic
+manhole open alli yeshwanthpur pls check,DRAINAGE,HIGH,final,synthetic
+streetlight not working malleshwaram since yesterday yaaru nodtilla,STREETLIGHT,LOW,final,synthetic
+water logging our street near innu sari maadilla,DRAINAGE,MEDIUM,final,synthetic
+water logging koramangala alli innu sari maadilla,DRAINAGE,MEDIUM,final,synthetic
+live wire hanging opposite Indiranagar pls check,ELECTRICITY,CRITICAL,final,synthetic
+noise from construction Malleshwaram,OTHER_REVIEW,LOW,final,synthetic
+sewage overflow indiranagar 2 days,DRAINAGE,HIGH,final,synthetic
+noise from construction our street sir pls help,OTHER_REVIEW,LOW,final,synthetic
+"street light off hatra yeshwanthpur, thumba dark plz fix",STREETLIGHT,MEDIUM,final,synthetic
+encroachment near main road sir pls help,OTHER_REVIEW,LOW,final,synthetic
+manhole open opposite btm layout yaaru nodtilla,DRAINAGE,HIGH,final,synthetic
+"exposed wires hathra our street, kids play there plz fix",ELECTRICITY,CRITICAL,final,synthetic
+water supply illa Koramangala one month thumba problem aagide,WATER,HIGH,final,synthetic
+"stagnant water electronic city 1 week, dengue fear thumba problem aagide",PUBLIC_HEALTH,HIGH,final,synthetic
+"exposed wires behind malleshwaram, kids play there",ELECTRICITY,CRITICAL,final,synthetic
+stray cattle Koramangala innu sari maadilla,OTHER_REVIEW,LOW,final,synthetic
+streetlight not working Majestic 3 days,STREETLIGHT,LOW,final,synthetic
+road flooding HSR Layout after rain innu sari maadilla,DRAINAGE,HIGH,final,synthetic
+power cut BTM Layout 10 days sir pls help,ELECTRICITY,MEDIUM,final,synthetic
+water logging Jayanagar alli innu sari maadilla,DRAINAGE,MEDIUM,final,synthetic
+garbage not collected near bus stand one month yaaru nodtilla,WASTE,LOW,final,synthetic
+water leak our street hatra 3 days innu sari maadilla,WATER,MEDIUM,final,synthetic
+tree branch opposite Jayanagar,OTHER_REVIEW,UNKNOWN,final,synthetic
+transformer sparking BTM Layout hathra yaaru nodtilla,ELECTRICITY,CRITICAL,final,synthetic
+footpath broken behind hebbal thumba problem aagide,ROADS,LOW,final,synthetic
+"exposed wires hatra Electronic City, kids play there pls check",ELECTRICITY,CRITICAL,final,synthetic
+dead dog on road majestic 4 dina inda plz fix,PUBLIC_HEALTH,MEDIUM,final,synthetic
+noise from construction Jayanagar pls check,OTHER_REVIEW,LOW,final,synthetic
+no street lights Banashankari one month thumba problem aagide,STREETLIGHT,MEDIUM,final,synthetic
+tree branch alli Majestic yaaru nodtilla,OTHER_REVIEW,UNKNOWN,final,synthetic
+"road damage near bus stand opposite, accident aagbahudu yaaru nodtilla",ROADS,HIGH,final,synthetic
+"trash pile Malleshwaram behind, dogs ella yaaru nodtilla",WASTE,MEDIUM,final,synthetic
+stray cattle Hebbal yaaru nodtilla,OTHER_REVIEW,LOW,final,synthetic
+"mosquitoes everywhere electronic city, stagnant water sir pls help",PUBLIC_HEALTH,MEDIUM,final,synthetic
+dead dog on road MG Road since yesterday plz fix,PUBLIC_HEALTH,MEDIUM,final,synthetic
+low water pressure our street innu sari maadilla,WATER,LOW,final,synthetic

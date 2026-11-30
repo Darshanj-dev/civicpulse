@@ -1,0 +1,176 @@
+{
+  "data_note": "Department/urgency trained on the labels file given; LID, normalization, stress and duplicate sets are hand-written synthetic examples. Scores show the pipeline works, not real-world accuracy.",
+  "tasks": [
+    {
+      "task": "Language ID",
+      "metric": "macro-F1, unseen spellings",
+      "classical_name": "char n-gram LR",
+      "classical": 0.8986,
+      "baseline_name": "rule lexicon",
+      "baseline": 0.0643,
+      "transformer_name": "mBERT token head",
+      "transformer": null,
+      "n": 364,
+      "note": "Transformer not run: needs token-labelled data."
+    },
+    {
+      "task": "Normalization",
+      "metric": "dictionary exact match",
+      "classical_name": "dictionary + rules",
+      "classical": 1.0,
+      "baseline_name": "protected tokens kept",
+      "baseline": 1.0,
+      "transformer_name": "IndicXlit",
+      "transformer": null,
+      "n": 14,
+      "note": "Transformer not run: IndicXlit not integrated."
+    },
+    {
+      "task": "Extraction (location)",
+      "metric": "accuracy on stress set",
+      "classical_name": "gazetteer",
+      "classical": 1.0,
+      "baseline_name": null,
+      "baseline": null,
+      "transformer_name": "mBERT BIO tagger",
+      "transformer": null,
+      "n": 18,
+      "note": "Transformer not run: needs span-labelled data."
+    },
+    {
+      "task": "Department",
+      "metric": "macro-F1, validation",
+      "classical_name": "TF-IDF + LR",
+      "classical": 1.0,
+      "baseline_name": null,
+      "baseline": null,
+      "transformer_name": "mBERT",
+      "transformer": 0.2718,
+      "n": 36,
+      "note": "Same split and seed for both models."
+    },
+    {
+      "task": "Urgency",
+      "metric": "macro-F1, validation",
+      "classical_name": "TF-IDF + LR",
+      "classical": 1.0,
+      "baseline_name": null,
+      "baseline": null,
+      "transformer_name": "mBERT",
+      "transformer": 0.2556,
+      "n": 36,
+      "note": "Critical recall on stress set: 1.0."
+    },
+    {
+      "task": "Duplicates",
+      "metric": "pair F1",
+      "classical_name": "gated hybrid",
+      "classical": 0.72,
+      "baseline_name": "TF-IDF cosine only",
+      "baseline": 0.029,
+      "transformer_name": "multilingual-E5",
+      "transformer": null,
+      "n": 86,
+      "note": "False merges: hybrid 0, TF-IDF only 20. Install sentence-transformers to compare multilingual-E5-small embeddings."
+    }
+  ],
+  "selective": [
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.3,
+      "coverage": 0.9167,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.8611,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.5833,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.1667,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.0278,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.0,
+      "accuracy": null
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.0,
+      "accuracy": null
+    }
+  ],
+  "failures": [
+    {
+      "input": "live wire was hanging last week but BESCOM fixed it",
+      "check": "hazard flag",
+      "expected": "False",
+      "got": "True",
+      "cause": "historical hazard"
+    },
+    {
+      "input": "Silk Board hathraa dodda gundi, 3 dina aitu",
+      "check": "department",
+      "expected": "ROADS",
+      "got": "WATER",
+      "cause": "unseen Kannada spelling"
+    },
+    {
+      "input": "ರಸ್ತೆಯಲ್ಲಿ ದೊಡ್ಡ ಗುಂಡಿ ಇದೆ",
+      "check": "department",
+      "expected": "ROADS",
+      "got": "DRAINAGE",
+      "cause": "Kannada script complaint"
+    },
+    {
+      "input": "my neighbour plays loud music at night",
+      "check": "department",
+      "expected": "OTHER_REVIEW",
+      "got": "STREETLIGHT",
+      "cause": "out of scope"
+    }
+  ],
+  "stress_total": 45,
+  "stress_passed": 41,
+  "critical_recall": 1.0,
+  "false_critical": 1,
+  "duplicates": {
+    "n_pairs": 86,
+    "tfidf": {
+      "precision": 0.0476,
+      "recall": 0.0208,
+      "f1": 0.029,
+      "false_merges": 20
+    },
+    "hybrid": {
+      "precision": 1.0,
+      "recall": 0.5625,
+      "f1": 0.72,
+      "false_merges": 0
+    },
+    "e5": null,
+    "e5_note": "Install sentence-transformers to compare multilingual-E5-small embeddings.",
+    "e5_error": "ModuleNotFoundError"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "eval": "unseen romanisation variants (synthetic)",
+  "n_train": 230,
+  "n_eval": 364,
+  "rule_macro_f1": 0.0643,
+  "char_lr_macro_f1": 0.8986,
+  "examples": [
+    {
+      "word": "aageede",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    },
+    {
+      "word": "aageella",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    },
+    {
+      "word": "aagidee",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    },
+    {
+      "word": "aagidhe",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    },
+    {
+      "word": "aagillaa",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    },
+    {
+      "word": "aaitu",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    },
+    {
+      "word": "aamelee",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    },
+    {
+      "word": "aaythu",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    },
+    {
+      "word": "aaytoo",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    },
+    {
+      "word": "aaytuu",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    },
+    {
+      "word": "aeedu",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    },
+    {
+      "word": "ageede",
+      "gold": "KN",
+      "rule": "EN",
+      "char_lr": "KN"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- yellow tile -->
+    <path android:fillColor="#FFD60A"
+        android:pathData="M42,26H66A16,16 0,0 1,82 42V66A16,16 0,0 1,66 82H42A16,16 0,0 1,26 66V42A16,16 0,0 1,42 26Z"/>
+    <!-- black location pin -->
+    <path android:fillColor="#000000"
+        android:pathData="M54,74C49,67 42,59 42,49A12,12 0,0 1,66 49C66,59 59,67 54,74Z"/>
+    <!-- yellow pulse line -->
+    <path android:strokeColor="#FFD60A" android:strokeWidth="2.4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M45.5,49L50,49L52,43.5L55.5,54L58,49L62.5,49"/>
+</vector>

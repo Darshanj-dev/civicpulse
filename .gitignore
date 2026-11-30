@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+# Local data and trained models (rebuilt with train.py / lid.py / evaluate.py)
+*.db
+backend/models/*.joblib
+# Android build output and machine-specific files
+android-app/build/
+android-app/app/build/
+android-app/.gradle/
+android-app/.idea/
+android-app/local.properties
+*.apk
+# macOS
+.DS_Store
