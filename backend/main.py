@@ -141,8 +141,15 @@ def list_complaints(limit: int = 100):
     return [dict(r) for r in rows]
 
 
+def clean_ref(cid: str) -> str:
+    import re
+    s = re.sub(r"[^A-Za-z0-9]", "", cid or "").upper()
+    return "CP-" + (s[2:] if s.startswith("CP") else s)
+
+
 @app.get("/complaints/{cid}")
 def get_complaint(cid: str):
+    cid = clean_ref(cid)
     with db() as conn:
         row = conn.execute("SELECT * FROM complaints WHERE id = ?", (cid,)).fetchone()
     if row is None:

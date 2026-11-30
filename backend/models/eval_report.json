@@ -137,13 +137,6 @@
       "cause": "unseen Kannada spelling"
     },
     {
-      "input": "ರಸ್ತೆಯಲ್ಲಿ ದೊಡ್ಡ ಗುಂಡಿ ಇದೆ",
-      "check": "department",
-      "expected": "ROADS",
-      "got": "DRAINAGE",
-      "cause": "Kannada script complaint"
-    },
-    {
       "input": "my neighbour plays loud music at night",
       "check": "department",
       "expected": "OTHER_REVIEW",
@@ -152,7 +145,7 @@
     }
   ],
   "stress_total": 45,
-  "stress_passed": 41,
+  "stress_passed": 42,
   "critical_recall": 1.0,
   "false_critical": 1,
   "duplicates": {

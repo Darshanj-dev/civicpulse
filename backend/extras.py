@@ -172,6 +172,8 @@ def events(limit: int = 50):
 
 @router.get("/complaints/{cid}/timeline")
 def timeline(cid: str):
+    import main
+    cid = main.clean_ref(cid)
     with conn() as c:
         row = c.execute("SELECT id, created_at FROM complaints WHERE id = ?", (cid,)).fetchone()
         if row is None:

@@ -26,6 +26,9 @@ val EXAMPLES = listOf(
     "Live wire" to "live wire hanging near Majestic bus stand",
     "Wire repaired" to "wire repaired yesterday near Majestic",
     "Water illa" to "Jayanagar alli water supply illa 2 dina inda",
+    "ಕನ್ನಡ ಗುಂಡಿ" to "ಸಿಲ್ಕ್ ಬೋರ್ಡ್ ಹತ್ರ ದೊಡ್ಡ ಗುಂಡಿ ಇದೆ, ಮೂರು ದಿನ ಆಯ್ತು",
+    "ಕನ್ನಡ ತಂತಿ" to "ಮೆಜೆಸ್ಟಿಕ್ ಹತ್ರ ಕರೆಂಟ್ ತಂತಿ ಬಿದ್ದಿದೆ",
+    "ಕನ್ನಡ ನೀರು" to "ಜಯನಗರದಲ್ಲಿ ನೀರು ಬರ್ತಿಲ್ಲ ೨ ದಿನದಿಂದ",
 )
 
 fun tokenColor(label: String?): Color = when (label) {
@@ -59,7 +62,7 @@ fun IntakeScreen(vm: IntakeViewModel) {
     ) {
         GlassCard {
             Text("Report a civic issue", fontSize = 20.sp, fontWeight = FontWeight.SemiBold, color = CP.Text)
-            Text("Kannada, English or both. Analysis updates as you type.", fontSize = 12.sp, color = CP.Muted)
+            Text("Type in ಕನ್ನಡ, Kanglish or English. Analysis updates as you type.", fontSize = 12.sp, color = CP.Muted)
             Spacer(Modifier.height(12.dp))
             OutlinedTextField(
                 value = vm.text,
@@ -104,8 +107,9 @@ fun IntakeScreen(vm: IntakeViewModel) {
                 Text(it, fontSize = 12.sp, color = CP.Muted)
             }
             Spacer(Modifier.height(4.dp))
-            Text("Got a reference like CP-1A2B3C4D? Check its status in the Track tab.", fontSize = 11.sp, color = CP.Muted)
+            Text("Got a tracking code like CP-1A2B3C4D? Check its status in the Track tab.", fontSize = 11.sp, color = CP.Muted)
         }
+        vm.savedRef?.let { ReferenceCard(it) }
         when (val s = vm.state) {
             IntakeState.Idle -> GlassCard {
                 Text("Start typing or tap a demo. Tags, details, route, urgency and location appear here live.", color = CP.Muted)
@@ -173,6 +177,11 @@ fun ResultView(r: AnalyzeResponse, note: String?) {
         Text("Normalized", fontSize = 11.sp, color = CP.Muted)
         Text(r.normalized_text ?: "—", color = CP.Text)
         Spacer(Modifier.height(8.dp))
+        if (r.input_script == "kannada") {
+            Text("Kannada script detected · read as", fontSize = 11.sp, color = CP.Muted)
+            Text(r.romanized_text ?: "—", color = CP.Text)
+            Spacer(Modifier.height(8.dp))
+        }
         Text("Kannada script", fontSize = 11.sp, color = CP.Muted)
         Text(r.native_script ?: "—", fontSize = 16.sp, color = CP.AmberText)
     }

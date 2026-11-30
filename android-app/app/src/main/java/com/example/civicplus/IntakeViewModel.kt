@@ -40,6 +40,8 @@ class IntakeViewModel : ViewModel() {
         private set
     var saveMessage by mutableStateOf<String?>(null)
         private set
+    var savedRef by mutableStateOf<String?>(null)
+        private set
 
     private var job: Job? = null
 
@@ -80,8 +82,10 @@ class IntakeViewModel : ViewModel() {
         if (text.isBlank() || saving) return
         viewModelScope.launch {
             saving = true
+            savedRef = null
             saveMessage = try {
                 val r = ApiClient.api.save(AnalyzeRequest(text))
+                savedRef = r.id
                 val dupes = r.duplicate_candidates.orEmpty().size
                 "Saved as ${r.id}" + if (dupes > 0) " · $dupes possible duplicate(s)" else ""
             } catch (e: CancellationException) {

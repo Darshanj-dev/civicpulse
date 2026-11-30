@@ -35,7 +35,6 @@ val screens = listOf("Command", "Intake", "Track", "Triage", "Map", "Incident", 
 fun CivicApp() {
     val vm: IntakeViewModel = viewModel()
     val dvm: DashboardViewModel = viewModel()
-    var selected by remember { mutableIntStateOf(1) }
     CompositionLocalProvider(LocalContentColor provides CP.Text) {
         GlassBackground {
             Column(Modifier.fillMaxSize().systemBarsPadding().imePadding()) {
@@ -44,10 +43,10 @@ fun CivicApp() {
                     Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 4.dp),
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    screens.forEachIndexed { i, name -> Pill(name, selected = selected == i) { selected = i } }
+                    screens.forEachIndexed { i, name -> Pill(name, selected = Nav.tab == i) { Nav.tab = i } }
                 }
                 Spacer(Modifier.height(8.dp))
-                when (selected) {
+                when (Nav.tab) {
                     0 -> CommandScreen(dvm)
                     1 -> IntakeScreen(vm)
                     2 -> TrackScreen()

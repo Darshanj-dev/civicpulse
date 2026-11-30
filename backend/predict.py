@@ -55,11 +55,11 @@ def predict_one(text, mode):
     rule = ""
     if mode == "hybrid":
         hazard = bool(a["safety"]["hazard"])
-        _, issues = nlp.find_entities(a["redacted_text"], nlp.find_locations(a["redacted_text"]))
+        _, issues = nlp.find_entities(a["romanized_text"], nlp.find_locations(a["romanized_text"]))
         if hazard:
             urg = "CRITICAL"
             rule = "hazard->CRITICAL"
-            if any(w in text.lower() for w in ELECTRIC_WORDS):
+            if any(w in (text + " " + a["romanized_text"]).lower() for w in ELECTRIC_WORDS):
                 dept = "ELECTRICITY"
                 rule += ",ELECTRICITY"
         elif conf < LOW_CONFIDENCE and issues:

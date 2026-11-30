@@ -18,6 +18,8 @@ data class AnalyzeResponse(
     val redacted_text: String?,
     val normalized_text: String?,
     val native_script: String?,
+    val romanized_text: String? = null,
+    val input_script: String? = null,
     val tokens: List<Token>?,
     val entities: List<Entity>?,
     val department: Prediction?,

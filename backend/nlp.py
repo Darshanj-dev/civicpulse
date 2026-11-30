@@ -6,6 +6,8 @@ classify.py. Gazetteer coordinates are approximate landmark centroids.
 import re
 import unicodedata
 
+import kannada
+
 try:
     from indic_transliteration import sanscript
     from indic_transliteration.sanscript import transliterate
@@ -143,7 +145,7 @@ def normalize(tokens) -> str:
 
 def normalize_text(text: str) -> str:
     """Convenience for training: same normalization used at prediction time."""
-    text = redact(text)
+    text = kannada.romanize(redact(text))
     return normalize(tokenize(text, find_locations(text)))
 
 
@@ -244,7 +246,8 @@ def _primary_issue(issues, safety):
 
 
 def analyze(raw_text: str) -> dict:
-    text = redact(raw_text.strip())
+    original = redact(raw_text.strip())
+    text = kannada.romanize(original)  # Kannada script -> romanized
     locs = find_locations(text)
     tokens = tokenize(text, locs)
     entities, issues = find_entities(text, locs)
@@ -265,9 +268,11 @@ def analyze(raw_text: str) -> dict:
         reasons.append("location unknown")
 
     return {
-        "redacted_text": text,
+        "redacted_text": original,
+        "romanized_text": text,
+        "input_script": "kannada" if kannada.has_kannada(original) else "latin",
         "normalized_text": normalize(tokens),
-        "native_script": to_kannada(tokens),
+        "native_script": original if kannada.has_kannada(original) else to_kannada(tokens),
         "tokens": tokens,
         "entities": entities,
         "location": location,
