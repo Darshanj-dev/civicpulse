@@ -182,3 +182,7 @@ civicpulse/
 - CoLI-Kanglish (ICON 2022): Kannada–English word-level language ID
 - AI4Bharat IndicXlit / Aksharantar: Indic transliteration
 - `google-bert/bert-base-multilingual-cased` · `intfloat/multilingual-e5-small`
+
+## Model
+
+Our own trained classifiers (TF-IDF + Logistic Regression), no LLM. Details: [MODEL.md](MODEL.md)
